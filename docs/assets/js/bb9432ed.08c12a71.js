@@ -1,5 +1,5 @@
 "use strict";
-(globalThis["webpackChunkknife_preview"] = globalThis["webpackChunkknife_preview"] || []).push([[59076],{
+(globalThis["webpackChunkknife_preview"] = globalThis["webpackChunkknife_preview"] || []).push([[52920],{
 
 /***/ 28453:
 /***/ ((__unused_webpack___webpack_module__, __webpack_exports__, __webpack_require__) => {
@@ -96,7 +96,7 @@ function MDXProvider(properties) {
 
 /***/ }),
 
-/***/ 55850:
+/***/ 73070:
 /***/ ((__unused_webpack_module, __webpack_exports__, __webpack_require__) => {
 
 // ESM COMPAT FLAG
@@ -108,17 +108,17 @@ __webpack_require__.d(__webpack_exports__, {
   contentTitle: () => (/* binding */ contentTitle),
   "default": () => (/* binding */ MDXContent),
   frontMatter: () => (/* binding */ frontMatter),
-  metadata: () => (/* reexport */ site_docs_en_knifes_k_000123_islamic_finance_finweek_kl_2026_index_md_741_namespaceObject),
+  metadata: () => (/* reexport */ site_docs_sk_knifes_k_000123_islamske_financie_finweek_kl_2026_index_md_bb9_namespaceObject),
   toc: () => (/* binding */ toc)
 });
 
-;// ./.docusaurus/docusaurus-plugin-content-docs/default/site-docs-en-knifes-k-000123-islamic-finance-finweek-kl-2026-index-md-741.json
-const site_docs_en_knifes_k_000123_islamic_finance_finweek_kl_2026_index_md_741_namespaceObject = /*#__PURE__*/JSON.parse('{"id":"en/knifes/K000123-Islamic-Finance-Finweek-KL-2026/K000123","title":"K000123 – Islamic finance for technologists: sukuk, tokenization and Shariah in practice (Finweek KL 2026)","description":"A concept primer on Islamic finance (riba, gharar, sukuk, maqasid, zakat, waqf), Labuan as a regulated hub, tokenized sukuk, and differences between Malaysia, Türkiye and Saudi Arabia. For architects and product builders who need the vocabulary of Finweek Kuala Lumpur 2026.","source":"@site/docs/en/knifes/K000123-Islamic-Finance-Finweek-KL-2026/index.md","sourceDirName":"en/knifes/K000123-Islamic-Finance-Finweek-KL-2026","slug":"/en/knifes/K000123-Islamic-Finance-Finweek-KL-2026/","permalink":"/en/knifes/K000123-Islamic-Finance-Finweek-KL-2026/","draft":false,"unlisted":false,"tags":[{"inline":true,"label":"islamic-finance","permalink":"/doc-tags/islamic-finance"},{"inline":true,"label":"sukuk","permalink":"/doc-tags/sukuk"},{"inline":true,"label":"tokenization","permalink":"/doc-tags/tokenization"},{"inline":true,"label":"maqasid","permalink":"/doc-tags/maqasid"},{"inline":true,"label":"zakat","permalink":"/doc-tags/zakat"},{"inline":true,"label":"waqf","permalink":"/doc-tags/waqf"},{"inline":true,"label":"labuan","permalink":"/doc-tags/labuan"},{"inline":true,"label":"malaysia","permalink":"/doc-tags/malaysia"},{"inline":true,"label":"fintech","permalink":"/doc-tags/fintech"}],"version":"current","frontMatter":{"fm_version":"1.0.1","fm_build":"2026-11-16T12:00:00.000000+00:00","fm_version_comment":"","id":"K000123","guid":"69d4eea7-ad3b-4e62-8358-a6743c0219db","dao":"knife","title":"K000123 – Islamic finance for technologists: sukuk, tokenization and Shariah in practice (Finweek KL 2026)","description":"A concept primer on Islamic finance (riba, gharar, sukuk, maqasid, zakat, waqf), Labuan as a regulated hub, tokenized sukuk, and differences between Malaysia, Türkiye and Saudi Arabia. For architects and product builders who need the vocabulary of Finweek Kuala Lumpur 2026.","author":"Roman Kazicka","authors":["Roman Kazicka"],"category":"","type":"guide","priority":"medium","tags":["islamic-finance","sukuk","tokenization","maqasid","zakat","waqf","labuan","malaysia","fintech"],"locale":"en","created":"2026-11-16 12:00","modified":"2026-11-16 12:00","status":"done","privacy":"public","rights_holder_content":"Roman Kazicka","rights_holder_system":"CAA / KNIFE / LetItGrow","license":"CC-BY-NC-SA-4.0","disclaimer":"Use at your own risk. Methods provided as-is; participation is voluntary and context-aware.","copyright":"© 2025 Roman Kazicka","origin_repo":"","origin_repo_url":"","origin_commit":"","origin_branch":"","origin_system":"CAA","origin_author":"Roman Kazicka","origin_imported_from":"","origin_import_date":"","fm_reserved1":"","fm_reserved2":""},"sidebar":"tutorialSidebar","previous":{"title":"K000122 – Local audio transcription and AI on top, private and offline","permalink":"/en/knifes/K000122-Local-Audio-Transcription/"},"next":{"title":"KNIFE – Knowledge In Friendly Examples","permalink":"/en/knifes/"}}');
+;// ./.docusaurus/docusaurus-plugin-content-docs/default/site-docs-sk-knifes-k-000123-islamske-financie-finweek-kl-2026-index-md-bb9.json
+const site_docs_sk_knifes_k_000123_islamske_financie_finweek_kl_2026_index_md_bb9_namespaceObject = /*#__PURE__*/JSON.parse('{"id":"sk/knifes/K000123-Islamske-Financie-Finweek-KL-2026/K000123","title":"K000123 – Islamské financie pre technikov: sukuk, tokenizácia a šaría v praxi (Finweek KL 2026)","description":"Pojmový základ islamských financií (riba, gharar, sukuk, maqasid, zakát, waqf), Labuan ako regulovaný hub, tokenizovaný sukuk a rozdiely Malajzia – Turecko – Saudská Arábia. Pre architektov a tvorcov produktov, ktorí potrebujú rozumieť jazyku konferencie Finweek Kuala Lumpur 2026.","source":"@site/docs/sk/knifes/K000123-Islamske-Financie-Finweek-KL-2026/index.md","sourceDirName":"sk/knifes/K000123-Islamske-Financie-Finweek-KL-2026","slug":"/sk/knifes/K000123-Islamske-Financie-Finweek-KL-2026/","permalink":"/sk/knifes/K000123-Islamske-Financie-Finweek-KL-2026/","draft":false,"unlisted":false,"tags":[{"inline":true,"label":"islamic-finance","permalink":"/doc-tags/islamic-finance"},{"inline":true,"label":"sukuk","permalink":"/doc-tags/sukuk"},{"inline":true,"label":"tokenization","permalink":"/doc-tags/tokenization"},{"inline":true,"label":"maqasid","permalink":"/doc-tags/maqasid"},{"inline":true,"label":"zakat","permalink":"/doc-tags/zakat"},{"inline":true,"label":"waqf","permalink":"/doc-tags/waqf"},{"inline":true,"label":"labuan","permalink":"/doc-tags/labuan"},{"inline":true,"label":"malaysia","permalink":"/doc-tags/malaysia"},{"inline":true,"label":"fintech","permalink":"/doc-tags/fintech"}],"version":"current","frontMatter":{"fm_version":"1.0.1","fm_build":"2026-11-16T12:00:00.000000+00:00","fm_version_comment":"","id":"K000123","guid":"e2c66349-82f1-41b1-96af-37e4935961e1","dao":"knife","title":"K000123 – Islamské financie pre technikov: sukuk, tokenizácia a šaría v praxi (Finweek KL 2026)","description":"Pojmový základ islamských financií (riba, gharar, sukuk, maqasid, zakát, waqf), Labuan ako regulovaný hub, tokenizovaný sukuk a rozdiely Malajzia – Turecko – Saudská Arábia. Pre architektov a tvorcov produktov, ktorí potrebujú rozumieť jazyku konferencie Finweek Kuala Lumpur 2026.","author":"Roman Kazicka","authors":["Roman Kazicka"],"category":"","type":"guide","priority":"medium","tags":["islamic-finance","sukuk","tokenization","maqasid","zakat","waqf","labuan","malaysia","fintech"],"locale":"sk","created":"2026-11-16 12:00","modified":"2026-11-16 12:00","status":"done","privacy":"public","rights_holder_content":"Roman Kazicka","rights_holder_system":"CAA / KNIFE / LetItGrow","license":"CC-BY-NC-SA-4.0","disclaimer":"Use at your own risk. Methods provided as-is; participation is voluntary and context-aware.","copyright":"© 2025 Roman Kazicka","origin_repo":"","origin_repo_url":"","origin_commit":"","origin_branch":"","origin_system":"CAA","origin_author":"Roman Kazicka","origin_imported_from":"","origin_import_date":"","fm_reserved1":"","fm_reserved2":""},"sidebar":"tutorialSidebar","previous":{"title":"K000122 – Lokálny prepis zvuku a AI nad ním, súkromne a offline","permalink":"/sk/knifes/K000122-Local-Audio-Transcription/"},"next":{"title":"K000124 – Claude od Chatu po API: Project, Thread, Code a enterprise roly (vrátane Kernaro AI)","permalink":"/sk/knifes/K000124-Claude-Architektura-Project-Thread-Code-API/"}}');
 // EXTERNAL MODULE: ./node_modules/react/jsx-runtime.js
 var jsx_runtime = __webpack_require__(74848);
 // EXTERNAL MODULE: ./node_modules/@mdx-js/react/lib/index.js
 var lib = __webpack_require__(28453);
-;// ./docs/en/knifes/K000123-Islamic-Finance-Finweek-KL-2026/index.md
+;// ./docs/sk/knifes/K000123-Islamske-Financie-Finweek-KL-2026/index.md
 
 
 const frontMatter = {
@@ -126,10 +126,10 @@ const frontMatter = {
 	fm_build: '2026-11-16T12:00:00.000000+00:00',
 	fm_version_comment: '',
 	id: 'K000123',
-	guid: '69d4eea7-ad3b-4e62-8358-a6743c0219db',
+	guid: 'e2c66349-82f1-41b1-96af-37e4935961e1',
 	dao: 'knife',
-	title: 'K000123 – Islamic finance for technologists: sukuk, tokenization and Shariah in practice (Finweek KL 2026)',
-	description: 'A concept primer on Islamic finance (riba, gharar, sukuk, maqasid, zakat, waqf), Labuan as a regulated hub, tokenized sukuk, and differences between Malaysia, Türkiye and Saudi Arabia. For architects and product builders who need the vocabulary of Finweek Kuala Lumpur 2026.',
+	title: 'K000123 – Islamské financie pre technikov: sukuk, tokenizácia a šaría v praxi (Finweek KL 2026)',
+	description: 'Pojmový základ islamských financií (riba, gharar, sukuk, maqasid, zakát, waqf), Labuan ako regulovaný hub, tokenizovaný sukuk a rozdiely Malajzia – Turecko – Saudská Arábia. Pre architektov a tvorcov produktov, ktorí potrebujú rozumieť jazyku konferencie Finweek Kuala Lumpur 2026.',
 	author: 'Roman Kazicka',
 	authors: [
 		'Roman Kazicka'
@@ -148,7 +148,7 @@ const frontMatter = {
 		'malaysia',
 		'fintech'
 	],
-	locale: 'en',
+	locale: 'sk',
 	created: '2026-11-16 12:00',
 	modified: '2026-11-16 12:00',
 	status: 'done',
@@ -169,7 +169,7 @@ const frontMatter = {
 	fm_reserved1: '',
 	fm_reserved2: ''
 };
-const contentTitle = 'Islamic finance for technologists: sukuk, tokenization and Shariah in practice';
+const contentTitle = 'Islamské financie pre technikov: sukuk, tokenizácia a šaría v praxi';
 
 const assets = {
 
@@ -178,56 +178,56 @@ const assets = {
 
 
 const toc = [{
-  "value": "🎯 What it solves",
-  "id": "-what-it-solves",
+  "value": "🎯 Čo rieši (účel, cieľ)",
+  "id": "-čo-rieši-účel-cieľ",
   "level": 2
 }, {
-  "value": "🧩 How it solves it",
-  "id": "-how-it-solves-it",
+  "value": "🧩 Ako to rieši (princíp)",
+  "id": "-ako-to-rieši-princíp",
   "level": 2
 }, {
-  "value": "Islamic vs. conventional bank",
-  "id": "islamic-vs-conventional-bank",
+  "value": "Islamská vs. konvenčná banka",
+  "id": "islamská-vs-konvenčná-banka",
   "level": 3
 }, {
-  "value": "🧪 How to use it",
-  "id": "-how-to-use-it",
+  "value": "🧪 Ako to použiť (aplikácia)",
+  "id": "-ako-to-použiť-aplikácia",
   "level": 2
 }, {
-  "value": "Sukuk, tokenization and smart contracts",
-  "id": "sukuk-tokenization-and-smart-contracts",
+  "value": "Sukuk, tokenizácia a smart contract",
+  "id": "sukuk-tokenizácia-a-smart-contract",
   "level": 3
 }, {
-  "value": "Offshore, Labuan and transparency",
-  "id": "offshore-labuan-and-transparency",
+  "value": "Offshore, Labuan a transparentnosť",
+  "id": "offshore-labuan-a-transparentnosť",
   "level": 3
 }, {
-  "value": "Maqasid and maslahah",
-  "id": "maqasid-and-maslahah",
+  "value": "Maqasid a maslahah",
+  "id": "maqasid-a-maslahah",
   "level": 3
 }, {
-  "value": "Zakat and waqf (Islamic social finance)",
-  "id": "zakat-and-waqf-islamic-social-finance",
+  "value": "Zakát a waqf (islamic social finance)",
+  "id": "zakát-a-waqf-islamic-social-finance",
   "level": 3
 }, {
-  "value": "Three markets, three accents",
-  "id": "three-markets-three-accents",
+  "value": "Tri trhy, tri akcenty",
+  "id": "tri-trhy-tri-akcenty",
   "level": 3
 }, {
-  "value": "⚡ Quick Guide",
-  "id": "-quick-guide",
+  "value": "⚡ Rýchly návod (Top)",
+  "id": "-rýchly-návod-top",
   "level": 2
 }, {
-  "value": "💡 Tips and Notes",
-  "id": "-tips-and-notes",
+  "value": "💡 Tipy a poznámky",
+  "id": "-tipy-a-poznámky",
   "level": 2
 }, {
-  "value": "✅ Summary",
-  "id": "-summary",
+  "value": "✅ Hodnota / Zhrnutie",
+  "id": "-hodnota--zhrnutie",
   "level": 2
 }, {
-  "value": "Sources",
-  "id": "sources",
+  "value": "Zdroje",
+  "id": "zdroje",
   "level": 2
 }];
 function _createMdxContent(props) {
@@ -260,11 +260,11 @@ function _createMdxContent(props) {
         children: [(0,jsx_runtime.jsx)(_components.strong, {
           children: "KNIFE"
         }), " – Knowledge In Friendly Examples\n", (0,jsx_runtime.jsx)(_components.strong, {
-          children: "Series:"
+          children: "Séria:"
         }), " Systemic Thinking in IT & Digital Fabrication\n", (0,jsx_runtime.jsx)(_components.strong, {
-          children: "Level:"
+          children: "Úroveň:"
         }), " Beginner\n", (0,jsx_runtime.jsx)(_components.strong, {
-          children: "Tags:"
+          children: "Tagy:"
         }), " ", (0,jsx_runtime.jsx)(_components.code, {
           children: "islamic-finance"
         }), " ", (0,jsx_runtime.jsx)(_components.code, {
@@ -287,40 +287,40 @@ function _createMdxContent(props) {
       }), "\n"]
     }), "\n", (0,jsx_runtime.jsx)(_components.header, {
       children: (0,jsx_runtime.jsx)(_components.h1, {
-        id: "islamic-finance-for-technologists-sukuk-tokenization-and-shariah-in-practice",
-        children: "Islamic finance for technologists: sukuk, tokenization and Shariah in practice"
+        id: "islamské-financie-pre-technikov-sukuk-tokenizácia-a-šaría-v-praxi",
+        children: "Islamské financie pre technikov: sukuk, tokenizácia a šaría v praxi"
       })
     }), "\n", (0,jsx_runtime.jsxs)(_components.blockquote, {
       children: ["\n", (0,jsx_runtime.jsxs)(_components.p, {
-        children: ["Based on notes from ", (0,jsx_runtime.jsx)(_components.strong, {
+        children: ["Vzniklo z poznámok z konferencie ", (0,jsx_runtime.jsx)(_components.strong, {
           children: "Finweek Kuala Lumpur 2026"
-        }), " (11–13 Nov 2026). This is a ", (0,jsx_runtime.jsx)(_components.strong, {
-          children: "concept primer and map"
-        }), ", not a record of the sessions. We do not claim what was said on stage."]
+        }), " (11. – 13. 11. 2026). Je to ", (0,jsx_runtime.jsx)(_components.strong, {
+          children: "pojmový základ a mapa"
+        }), ", nie záznam prednášok. Čo konkrétne na pódiu zaznelo, tu netvrdíme."]
       }), "\n"]
     }), "\n", (0,jsx_runtime.jsx)(_components.h2, {
-      id: "-what-it-solves",
-      children: "🎯 What it solves"
+      id: "-čo-rieši-účel-cieľ",
+      children: "🎯 Čo rieši (účel, cieľ)"
     }), "\n", (0,jsx_runtime.jsx)(_components.p, {
-      children: "At a fintech conference in Kuala Lumpur, Islamic finance is everyday language: sukuk, maqasid, waqf, tokenization. An architect, analyst or product builder from outside this world often cannot tell what really differs from conventional banking, or where it meets technology (blockchain, smart contracts)."
+      children: "Na fintech konferencii v Kuala Lumpur sa o islamských financiách hovorí ako o bežnom jazyku: sukuk, maqasid, waqf, tokenizácia. Architekt, analytik alebo tvorca produktu zo Západu často nevie, čo je skutočný rozdiel oproti konvenčnému bankovníctvu a kde sa zbiehajú s technológiou (blockchain, smart contract)."
     }), "\n", (0,jsx_runtime.jsxs)(_components.p, {
-      children: ["This KNIFE gives one page of orientation: ", (0,jsx_runtime.jsx)(_components.strong, {
-        children: "core terms, a comparison table, tokenized sukuk, and how three key markets differ"
-      }), " (Malaysia, Türkiye, Saudi Arabia)."]
+      children: ["Tento KNIFE dáva jednu stranu orientácie: ", (0,jsx_runtime.jsx)(_components.strong, {
+        children: "základné pojmy, tabuľku porovnania, tokenizovaný sukuk a to, v čom sa líšia tri kľúčové trhy"
+      }), " (Malajzia, Turecko, Saudská Arábia)."]
     }), "\n", (0,jsx_runtime.jsx)(_components.h2, {
-      id: "-how-it-solves-it",
-      children: "🧩 How it solves it"
+      id: "-ako-to-rieši-princíp",
+      children: "🧩 Ako to rieši (princíp)"
     }), "\n", (0,jsx_runtime.jsxs)(_components.p, {
-      children: ["Islamic finance rests on one idea: ", (0,jsx_runtime.jsx)(_components.strong, {
-        children: "money should not earn money by itself; profit should come from real economic activity and shared risk."
-      }), " The rules that follow can be read as product design constraints:"]
+      children: ["Islamské financie stoja na jednej myšlienke: ", (0,jsx_runtime.jsx)(_components.strong, {
+        children: "peniaze nemajú zarábať samy, zisk má vznikať z reálnej ekonomickej činnosti a zdieľaného rizika."
+      }), " Z toho vyplývajú pravidlá, ktoré sa dajú čítať ako návrhové obmedzenia produktu:"]
     }), "\n", (0,jsx_runtime.jsxs)(_components.table, {
       children: [(0,jsx_runtime.jsx)(_components.thead, {
         children: (0,jsx_runtime.jsxs)(_components.tr, {
           children: [(0,jsx_runtime.jsx)(_components.th, {
-            children: "Principle"
+            children: "Princíp"
           }), (0,jsx_runtime.jsx)(_components.th, {
-            children: "Meaning"
+            children: "Význam"
           })]
         })
       }), (0,jsx_runtime.jsxs)(_components.tbody, {
@@ -330,292 +330,292 @@ function _createMdxContent(props) {
               children: "Riba"
             })
           }), (0,jsx_runtime.jsx)(_components.td, {
-            children: "prohibition of interest"
+            children: "zákaz úroku"
           })]
         }), (0,jsx_runtime.jsxs)(_components.tr, {
           children: [(0,jsx_runtime.jsxs)(_components.td, {
             children: [(0,jsx_runtime.jsx)(_components.strong, {
               children: "Gharar"
-            }), " and ", (0,jsx_runtime.jsx)(_components.strong, {
+            }), " a ", (0,jsx_runtime.jsx)(_components.strong, {
               children: "maysir"
             })]
           }), (0,jsx_runtime.jsx)(_components.td, {
-            children: "prohibition of excessive uncertainty and pure speculation"
+            children: "zákaz nadmernej neistoty a čistej špekulácie"
           })]
         }), (0,jsx_runtime.jsxs)(_components.tr, {
           children: [(0,jsx_runtime.jsx)(_components.td, {
             children: (0,jsx_runtime.jsx)(_components.strong, {
-              children: "Haram sectors"
+              children: "Haram odvetvia"
             })
           }), (0,jsx_runtime.jsx)(_components.td, {
-            children: "no financing of e.g. alcohol, gambling, weapons"
+            children: "zákaz financovať napr. alkohol, hazard, zbrane"
           })]
         }), (0,jsx_runtime.jsxs)(_components.tr, {
           children: [(0,jsx_runtime.jsx)(_components.td, {
             children: (0,jsx_runtime.jsx)(_components.strong, {
-              children: "Real asset"
+              children: "Reálne aktívum"
             })
           }), (0,jsx_runtime.jsx)(_components.td, {
-            children: "every transaction rests on something tangible"
+            children: "transakcia musí stáť na niečom hmotnom"
           })]
         }), (0,jsx_runtime.jsxs)(_components.tr, {
           children: [(0,jsx_runtime.jsx)(_components.td, {
             children: (0,jsx_runtime.jsx)(_components.strong, {
-              children: "Shariah board"
+              children: "Šaría board"
             })
           }), (0,jsx_runtime.jsx)(_components.td, {
-            children: "an independent body approves and monitors products"
+            children: "nezávislý orgán produkt schvaľuje a kontroluje"
           })]
         })]
       })]
     }), "\n", (0,jsx_runtime.jsx)(_components.h3, {
-      id: "islamic-vs-conventional-bank",
-      children: "Islamic vs. conventional bank"
+      id: "islamská-vs-konvenčná-banka",
+      children: "Islamská vs. konvenčná banka"
     }), "\n", (0,jsx_runtime.jsxs)(_components.table, {
       children: [(0,jsx_runtime.jsx)(_components.thead, {
         children: (0,jsx_runtime.jsxs)(_components.tr, {
           children: [(0,jsx_runtime.jsx)(_components.th, {
-            children: "Area"
+            children: "Oblasť"
           }), (0,jsx_runtime.jsx)(_components.th, {
-            children: "Islamic bank"
+            children: "Islamská banka"
           }), (0,jsx_runtime.jsx)(_components.th, {
-            children: "Conventional bank"
+            children: "Konvenčná banka"
           })]
         })
       }), (0,jsx_runtime.jsxs)(_components.tbody, {
         children: [(0,jsx_runtime.jsxs)(_components.tr, {
           children: [(0,jsx_runtime.jsx)(_components.td, {
-            children: "Price of money"
+            children: "Cena peňazí"
           }), (0,jsx_runtime.jsx)(_components.td, {
-            children: "Profit from trade, leasing, partnership"
+            children: "Zisk z obchodu, prenájmu, podielu"
           }), (0,jsx_runtime.jsx)(_components.td, {
-            children: "Interest"
+            children: "Úrok"
           })]
         }), (0,jsx_runtime.jsxs)(_components.tr, {
           children: [(0,jsx_runtime.jsx)(_components.td, {
-            children: "Client relationship"
+            children: "Vzťah s klientom"
           }), (0,jsx_runtime.jsx)(_components.td, {
-            children: "Business partner"
+            children: "Obchodný partner"
           }), (0,jsx_runtime.jsx)(_components.td, {
-            children: "Lender and borrower"
+            children: "Veriteľ a dlžník"
           })]
         }), (0,jsx_runtime.jsxs)(_components.tr, {
           children: [(0,jsx_runtime.jsx)(_components.td, {
-            children: "Financing"
+            children: "Úver"
           }), (0,jsx_runtime.jsx)(_components.td, {
             children: "Murabaha, Ijara"
           }), (0,jsx_runtime.jsx)(_components.td, {
-            children: "Interest-bearing loan"
+            children: "Úver s úrokom"
           })]
         }), (0,jsx_runtime.jsxs)(_components.tr, {
           children: [(0,jsx_runtime.jsx)(_components.td, {
-            children: "Risk sharing"
+            children: "Zdieľanie rizika"
           }), (0,jsx_runtime.jsx)(_components.td, {
-            children: "Musharaka, Mudaraba: profit and loss are shared"
+            children: "Musharaka, Mudaraba: zisk aj strata sa delia"
           }), (0,jsx_runtime.jsx)(_components.td, {
-            children: "Mainly the borrower"
+            children: "Nesie hlavne dlžník"
           })]
         }), (0,jsx_runtime.jsxs)(_components.tr, {
           children: [(0,jsx_runtime.jsx)(_components.td, {
-            children: "Underlying"
+            children: "Podklad"
           }), (0,jsx_runtime.jsx)(_components.td, {
-            children: "Real asset"
+            children: "Reálne aktívum"
           }), (0,jsx_runtime.jsx)(_components.td, {
-            children: "Not required"
+            children: "Nie je podmienkou"
           })]
         }), (0,jsx_runtime.jsxs)(_components.tr, {
           children: [(0,jsx_runtime.jsx)(_components.td, {
-            children: "Bond"
+            children: "Dlhopis"
           }), (0,jsx_runtime.jsx)(_components.td, {
             children: "Sukuk"
           }), (0,jsx_runtime.jsx)(_components.td, {
-            children: "Bond"
+            children: "Dlhopis"
           })]
         }), (0,jsx_runtime.jsxs)(_components.tr, {
           children: [(0,jsx_runtime.jsx)(_components.td, {
-            children: "Oversight"
+            children: "Dohľad"
           }), (0,jsx_runtime.jsx)(_components.td, {
-            children: "Regulator + Shariah board"
+            children: "Regulátor + šaría board"
           }), (0,jsx_runtime.jsx)(_components.td, {
-            children: "Regulator"
+            children: "Regulátor"
           })]
         })]
       })]
     }), "\n", (0,jsx_runtime.jsxs)(_components.p, {
-      children: ["An honest note: the economic outcome of, say, murabaha can resemble a fixed-rate loan. How \"truly Islamic\" that is remains a matter of scholarly debate. This is where ", (0,jsx_runtime.jsx)(_components.strong, {
+      children: ["Poctivá poznámka: ekonomický výsledok napr. murabahy môže pripomínať úver s fixnou sadzbou. Nakoľko je to „skutočne islamské“, je predmetom odbornej debaty. Práve na to sa viaže pojem ", (0,jsx_runtime.jsx)(_components.strong, {
         children: "maqasid"
-      }), " (below) enters."]
+      }), " nižšie."]
     }), "\n", (0,jsx_runtime.jsx)(_components.h2, {
-      id: "-how-to-use-it",
-      children: "🧪 How to use it"
+      id: "-ako-to-použiť-aplikácia",
+      children: "🧪 Ako to použiť (aplikácia)"
     }), "\n", (0,jsx_runtime.jsx)(_components.h3, {
-      id: "sukuk-tokenization-and-smart-contracts",
-      children: "Sukuk, tokenization and smart contracts"
+      id: "sukuk-tokenizácia-a-smart-contract",
+      children: "Sukuk, tokenizácia a smart contract"
     }), "\n", (0,jsx_runtime.jsxs)(_components.ul, {
       children: ["\n", (0,jsx_runtime.jsxs)(_components.li, {
         children: [(0,jsx_runtime.jsx)(_components.strong, {
           children: "Sukuk"
-        }), ": a certificate of ownership share in a real asset (building, infrastructure). The investor receives part of the asset's return, not interest. The \"asset-backed\" vs. \"asset-based\" distinction is debated: does the investor own the asset, or only hold a claim on a cash flow?"]
+        }), ": certifikát podielu na reálnom aktíve (budova, infraštruktúra). Investor dostáva časť výnosu z aktíva, nie úrok. Rozdiel „asset-backed“ a „asset-based“ je predmetom diskusie: vlastní investor aktívum, alebo má len nárok na tok platieb?"]
       }), "\n", (0,jsx_runtime.jsxs)(_components.li, {
         children: [(0,jsx_runtime.jsx)(_components.strong, {
-          children: "Tokenization"
-        }), ": rights to an asset recorded as a digital token (fractional ownership, faster settlement, programmable payouts)."]
+          children: "Tokenizácia"
+        }), ": práva na aktívum zapísané ako digitálny token (frakčné vlastníctvo, rýchle vyrovnanie, programovateľné výplaty)."]
       }), "\n", (0,jsx_runtime.jsxs)(_components.li, {
         children: [(0,jsx_runtime.jsx)(_components.strong, {
-          children: "Tokenized sukuk"
-        }), ": a sukuk issued or recorded as a token, with a smart contract paying out the return. ", (0,jsx_runtime.jsx)(_components.strong, {
-          children: "A Shariah board must still approve it"
-        }), ", and scholarly opinions on digital assets differ."]
+          children: "Tokenizovaný sukuk"
+        }), ": sukuk vydaný alebo evidovaný ako token, výnos vypláca smart contract. ", (0,jsx_runtime.jsx)(_components.strong, {
+          children: "Šaría board ho musí schváliť"
+        }), " a názory učených na digitálne aktíva sa líšia."]
       }), "\n", (0,jsx_runtime.jsxs)(_components.li, {
         children: [(0,jsx_runtime.jsx)(_components.strong, {
           children: "Blockchain"
-        }), " is a distributed ledger that cannot be altered retroactively. A ", (0,jsx_runtime.jsx)(_components.strong, {
-          children: "smart contract"
-        }), " is a program on it that executes when conditions are met. It automates an agreement, but ", (0,jsx_runtime.jsx)(_components.strong, {
-          children: "is not automatically a legally binding contract"
-        }), ". Code executes its bugs as faithfully as its logic, which is why it is audited."]
+        }), " je distribuovaná kniha záznamov, ktorá sa spätne nedá meniť. ", (0,jsx_runtime.jsx)(_components.strong, {
+          children: "Smart contract"
+        }), " je program na nej, ktorý sa vykoná po splnení podmienok. Automatizuje dohodu, ", (0,jsx_runtime.jsx)(_components.strong, {
+          children: "nie je automaticky právne záväznou zmluvou"
+        }), ". Kód vykoná aj svoju chybu, preto sa audituje."]
       }), "\n"]
     }), "\n", (0,jsx_runtime.jsx)(_components.h3, {
-      id: "offshore-labuan-and-transparency",
-      children: "Offshore, Labuan and transparency"
+      id: "offshore-labuan-a-transparentnosť",
+      children: "Offshore, Labuan a transparentnosť"
     }), "\n", (0,jsx_runtime.jsx)(_components.p, {
-      children: "Offshore is not illegal in itself. Failing to declare income and accounts, tax evasion and money laundering are. Countries now exchange account data automatically (CRS, FATCA), so a tax resident of the EU must declare foreign income and assets."
+      children: "Offshore samo o sebe nie je nelegálne. Nelegálne je nepriznanie príjmov a účtov, daňový únik a pranie špinavých peňazí. Dnes si krajiny automaticky vymieňajú dáta o účtoch (CRS, FATCA), takže daňový rezident SR/EÚ musí príjmy a majetok v zahraničí priznať."
     }), "\n", (0,jsx_runtime.jsxs)(_components.p, {
       children: [(0,jsx_runtime.jsx)(_components.strong, {
         children: "Labuan IBFC"
-      }), " is Malaysia's international financial centre (since 1990), with a single regulator, Labuan FSA. It calls itself \"mid-shore\": a regulated jurisdiction with supervision, not an unsupervised tax haven [2][3][4]. It focuses on banking, wealth management, insurance (captive), digital services and Islamic finance [4]. It also cites a \"Shariah-compliant blockchain hub\" strategy and a first climate sukuk [5][6]."]
+      }), " je malajzijské medzinárodné finančné centrum (od 1990) s jediným regulátorom Labuan FSA. Samo sa označuje ako „mid-shore“: regulovaná jurisdikcia s dohľadom, nie daňový raj bez kontroly [2][3][4]. Zameriava sa na banking, wealth management, poistenie (captive), digitálne služby a islamské financie [4]. Uvádza aj stratégiu „Shariah-compliant blockchain hub“ a prvý klimatický sukuk [5][6]."]
     }), "\n", (0,jsx_runtime.jsx)(_components.h3, {
-      id: "maqasid-and-maslahah",
-      children: "Maqasid and maslahah"
+      id: "maqasid-a-maslahah",
+      children: "Maqasid a maslahah"
     }), "\n", (0,jsx_runtime.jsxs)(_components.p, {
       children: [(0,jsx_runtime.jsx)(_components.strong, {
         children: "Maqasid al-Shariah"
-      }), " are the higher objectives of Shariah, meaning the purpose of the rules, not only their letter. In Islamic finance these are cited as circulation of wealth, fair and transparent practices, and justice [7]. ", (0,jsx_runtime.jsx)(_components.strong, {
+      }), " sú vyššie ciele šaríe, teda zmysel pravidiel, nie len ich litera. V islamských financiách sa uvádzajú obeh bohatstva, férové a transparentné praktiky a spravodlivosť [7]. ", (0,jsx_runtime.jsx)(_components.strong, {
         children: "Maslahah"
-      }), " is public interest, closely tied to maqasid [8]. The practical consequence is a \"substance over form\" argument: a product that is formally compliant but economically resembles a loan can be criticized."]
+      }), " je verejný záujem, s maqasid úzko spätý pojem [8]. Praktický dôsledok je argument „podstata pred formou“: produkt, ktorý formálne vyhovuje, ale ekonomicky pripomína úver, sa dá kritizovať."]
     }), "\n", (0,jsx_runtime.jsx)(_components.h3, {
-      id: "zakat-and-waqf-islamic-social-finance",
-      children: "Zakat and waqf (Islamic social finance)"
+      id: "zakát-a-waqf-islamic-social-finance",
+      children: "Zakát a waqf (islamic social finance)"
     }), "\n", (0,jsx_runtime.jsxs)(_components.ul, {
       children: ["\n", (0,jsx_runtime.jsxs)(_components.li, {
         children: [(0,jsx_runtime.jsx)(_components.strong, {
-          children: "Zakat"
-        }), ": an obligatory charitable payment to those in need (commonly about 2.5% of eligible wealth; exact rules vary)."]
+          children: "Zakát"
+        }), ": povinný islamský dar potrebným (v bežnom výklade zhruba 2,5 % z oprávneného majetku, presné pravidlá sa líšia)."]
       }), "\n", (0,jsx_runtime.jsxs)(_components.li, {
         children: [(0,jsx_runtime.jsx)(_components.strong, {
           children: "Waqf"
-        }), ": a permanent endowment. The asset is given in perpetuity and its yield serves public-benefit goals (a school, a hospital)."]
+        }), ": trvalý fond. Majetok sa daruje natrvalo a jeho výnos slúži verejnoprospešným cieľom (škola, nemocnica)."]
       }), "\n", (0,jsx_runtime.jsxs)(_components.li, {
         children: [(0,jsx_runtime.jsx)(_components.strong, {
           children: "World Zakat and Waqf Forum (WZWF)"
-        }), ": a platform of institutions managing these funds. Founded 2010 as World Zakat Forum, renamed in 2021, its 14th edition took place 13–15 Oct 2025 in Kuching, and Malaysia is its permanent secretariat [9][10][11]. The Global Zakat and Waqf Policy Advisory Council issues Zakat Core Principles and Waqf Core Principles [12]."]
+        }), ": platforma inštitúcií, ktoré tieto fondy spravujú. Vznikol 2010 ako World Zakat Forum, od 2021 má dnešný názov, 14. ročník bol 13. – 15. 10. 2025 v Kuchingu a Malajzia je jeho stálym sekretariátom [9][10][11]. Rada Global Zakat and Waqf Policy Advisory Council vydáva Zakat Core Principles a Waqf Core Principles [12]."]
       }), "\n", (0,jsx_runtime.jsx)(_components.li, {
-        children: "Linking waqf with sukuk or tokenization is discussed in the literature. It is not an established standard."
+        children: "Spojenie waqf so sukukom alebo tokenizáciou sa v odbornej diskusii spomína. Nie je to zavedený štandard."
       }), "\n"]
     }), "\n", (0,jsx_runtime.jsx)(_components.h3, {
-      id: "three-markets-three-accents",
-      children: "Three markets, three accents"
+      id: "tri-trhy-tri-akcenty",
+      children: "Tri trhy, tri akcenty"
     }), "\n", (0,jsx_runtime.jsxs)(_components.table, {
       children: [(0,jsx_runtime.jsx)(_components.thead, {
         children: (0,jsx_runtime.jsxs)(_components.tr, {
           children: [(0,jsx_runtime.jsx)(_components.th, {}), (0,jsx_runtime.jsx)(_components.th, {
-            children: "Malaysia"
+            children: "Malajzia"
           }), (0,jsx_runtime.jsx)(_components.th, {
-            children: "Türkiye"
+            children: "Turecko"
           }), (0,jsx_runtime.jsx)(_components.th, {
-            children: "Saudi Arabia"
+            children: "Saudská Arábia"
           })]
         })
       }), (0,jsx_runtime.jsxs)(_components.tbody, {
         children: [(0,jsx_runtime.jsxs)(_components.tr, {
           children: [(0,jsx_runtime.jsx)(_components.td, {
-            children: "Role"
+            children: "Rola"
           }), (0,jsx_runtime.jsx)(_components.td, {
-            children: "Central hub, Labuan IBFC, deep Islamic capital market"
+            children: "Centrálny hub, Labuan IBFC, silný islamský kapitálový trh"
           }), (0,jsx_runtime.jsxs)(_components.td, {
-            children: ["Participation banks; sukuk known as ", (0,jsx_runtime.jsx)(_components.em, {
+            children: ["Participačné banky, sukuk pod názvom ", (0,jsx_runtime.jsx)(_components.em, {
               children: "kira sertifikaları"
             }), " (lease certificates) [13][14]"]
           }), (0,jsx_runtime.jsx)(_components.td, {
-            children: "One of the world's largest sukuk issuers, 2025: ≈ USD 72.5 bn (S&P) [15]"
+            children: "Jeden z najväčších emitentov sukuk na svete, 2025: ≈ 72,5 mld. USD (S&P) [15]"
           })]
         }), (0,jsx_runtime.jsxs)(_components.tr, {
           children: [(0,jsx_runtime.jsx)(_components.td, {
             children: "Governance"
           }), (0,jsx_runtime.jsx)(_components.td, {
-            children: "Centralized Shariah advisory councils at the regulators"
+            children: "Centralizované šaría rady (SAC) pri regulátoroch"
           }), (0,jsx_runtime.jsx)(_components.td, {
-            children: "Capital-market regulation (CMB), sukuk through lease-certificate structures [13]"
+            children: "Regulácia cez kapitálový trh (CMB), sukuk cez lease-certificate štruktúry [13]"
           }), (0,jsx_runtime.jsx)(_components.td, {
-            children: "More decentralized Shariah board model, strong influence of AAOIFI standards"
+            children: "Decentralizovanejší model šaría rád, silný vplyv štandardov AAOIFI"
           })]
         }), (0,jsx_runtime.jsxs)(_components.tr, {
           children: [(0,jsx_runtime.jsx)(_components.td, {
-            children: "Contested structures"
+            children: "Postoj k sporným štruktúram"
           }), (0,jsx_runtime.jsxs)(_components.td, {
-            children: ["Generally more permissive (e.g. conditionally permitted ", (0,jsx_runtime.jsx)(_components.em, {
+            children: ["Zvyčajne liberálnejší (napr. podmienečne povolený ", (0,jsx_runtime.jsx)(_components.em, {
               children: "bai inah"
-            }), " and ", (0,jsx_runtime.jsx)(_components.em, {
+            }), " a ", (0,jsx_runtime.jsx)(_components.em, {
               children: "tawarruq"
             }), ") [16]"]
           }), (0,jsx_runtime.jsx)(_components.td, {
-            children: "Ijara, murabaha, musharaka, mudaraba-based certificates [13]"
+            children: "Štruktúry typu ijara, murabaha, musharaka, mudaraba pre certifikáty [13]"
           }), (0,jsx_runtime.jsx)(_components.td, {
-            children: "Gulf approach is generally stricter [16]"
+            children: "Zálivový prístup je zvyčajne prísnejší [16]"
           })]
         })]
       })]
     }), "\n", (0,jsx_runtime.jsx)(_components.p, {
-      children: "Figures and characterizations are indicative and come from secondary sources. Verify with the regulator and a Shariah adviser before relying on them in a contract or product."
+      children: "Čísla a charakteristiky sú orientačné, zo sekundárnych zdrojov. Pred použitím v zmluve alebo produkte ich over u regulátora a šaría poradcu."
     }), "\n", (0,jsx_runtime.jsx)(_components.h2, {
-      id: "-quick-guide",
-      children: "⚡ Quick Guide"
+      id: "-rýchly-návod-top",
+      children: "⚡ Rýchly návod (Top)"
     }), "\n", (0,jsx_runtime.jsx)(_components.p, {
-      children: "Before a first meeting with an Islamic finance partner, ask yourself:"
+      children: "Pred prvým stretnutím s partnerom z islamských financií si odpovedz:"
     }), "\n", (0,jsx_runtime.jsxs)(_components.ol, {
       children: ["\n", (0,jsx_runtime.jsx)(_components.li, {
-        children: "Which market are you targeting (Malaysia, Türkiye, the Gulf)? Shariah interpretation differs between them."
+        children: "Ktorý trh cieliš (Malajzia, Turecko, Záliv)? Šaría interpretácia sa medzi nimi líši."
       }), "\n", (0,jsx_runtime.jsx)(_components.li, {
-        children: "Is the product built on a real asset and shared risk, or is it a conventional loan \"re-labelled\"?"
+        children: "Je produkt postavený na reálnom aktíve a zdieľaní rizika, alebo len „prelepený“ konvenčný úver?"
       }), "\n", (0,jsx_runtime.jsx)(_components.li, {
-        children: "Who is your Shariah board or adviser, and what do you need from them in writing?"
+        children: "Kto bude tvoj šaría board alebo poradca a čo od neho potrebuješ písomne?"
       }), "\n", (0,jsx_runtime.jsxs)(_components.li, {
-        children: ["If you tokenize: what is actually on-chain and what is not? Personal data ", (0,jsx_runtime.jsx)(_components.strong, {
-          children: "never on-chain"
-        }), " (GDPR, right to erasure); at most a hash."]
+        children: ["Ak tokenizuješ: čo je skutočne na blockchaine a čo nie? Osobné údaje ", (0,jsx_runtime.jsx)(_components.strong, {
+          children: "nikdy on-chain"
+        }), " (GDPR, právo na vymazanie), ide najviac hash."]
       }), "\n", (0,jsx_runtime.jsx)(_components.li, {
-        children: "What is the legal nature of the token in that jurisdiction (in the EU e.g. MiCA, verify with counsel)?"
+        children: "Aká je právna povaha tokenu v danej jurisdikcii (v EÚ napr. MiCA, overiť s právnikom)?"
       }), "\n"]
     }), "\n", (0,jsx_runtime.jsx)(_components.h2, {
-      id: "-tips-and-notes",
-      children: "💡 Tips and Notes"
+      id: "-tipy-a-poznámky",
+      children: "💡 Tipy a poznámky"
     }), "\n", (0,jsx_runtime.jsxs)(_components.ul, {
       children: ["\n", (0,jsx_runtime.jsxs)(_components.li, {
         children: [(0,jsx_runtime.jsx)(_components.strong, {
-          children: "Tokenize only when the task demands it."
-        }), " A smart contract makes sense where it solves a concrete problem (e.g. automatic revenue sharing among several partners), not as an end in itself. Until then, one interface in the architecture (record-keeping and settlement) that can be swapped later is enough."]
+          children: "Tokenizuj až keď to úloha žiada."
+        }), " Smart contract dáva zmysel tam, kde rieši konkrétny problém (napr. automatické delenie výnosov medzi viacerých partnerov), nie ako samoúčel. Dovtedy stačí v architektúre jedno rozhranie (evidencia a vyúčtovanie), ktoré sa dá neskôr vymeniť."]
       }), "\n", (0,jsx_runtime.jsxs)(_components.li, {
-        children: ["When working from audio or slides, verify spelling. \"Makashi\" heard in a talk was most likely ", (0,jsx_runtime.jsx)(_components.em, {
+        children: ["Pri pojmoch zo zvuku/prezentácie si overuj pravopis. „Makashi“ z prednášky bolo pravdepodobne ", (0,jsx_runtime.jsx)(_components.em, {
           children: "maqasid"
-        }), ". For local transcription of recordings see ", (0,jsx_runtime.jsx)(_components.a, {
+        }), ". O lokálnom prepise nahrávok pozri ", (0,jsx_runtime.jsx)(_components.a, {
           href: "../K000122-Local-Audio-Transcription/",
           children: "K000122"
         }), "."]
       }), "\n", (0,jsx_runtime.jsxs)(_components.li, {
-        children: ["What is ", (0,jsx_runtime.jsx)(_components.strong, {
-          children: "not"
-        }), " here: a record of the panel on tokenizing waqf and sukuk, how Labuan FSA regulates Islamic banks and digital assets, and a detailed Shariah view on tokenized assets. These are open questions for a follow-up KNIFE."]
+        children: ["Čo tu ", (0,jsx_runtime.jsx)(_components.strong, {
+          children: "nie je"
+        }), ": záznam z panelu o tokenizácii waqf a sukuk, regulácia islamských bánk a digitálnych aktív v Labuane a podrobný šaría pohľad na tokenizované aktíva. Sú to otvorené otázky na ďalší KNIFE."]
       }), "\n"]
     }), "\n", (0,jsx_runtime.jsx)(_components.h2, {
-      id: "-summary",
-      children: "✅ Summary"
+      id: "-hodnota--zhrnutie",
+      children: "✅ Hodnota / Zhrnutie"
     }), "\n", (0,jsx_runtime.jsxs)(_components.p, {
-      children: ["Islamic finance is ", (0,jsx_runtime.jsx)(_components.strong, {
-        children: "real asset + shared risk + Shariah oversight"
-      }), ". Sukuk is its \"bond\"; tokenization and smart contracts are a technical layer on top, not a replacement for the legal framework or Shariah approval. Malaysia, Türkiye and Saudi Arabia use the same vocabulary with different accents, so choose the market and the adviser first."]
+      children: ["Islamské financie sú ", (0,jsx_runtime.jsx)(_components.strong, {
+        children: "reálne aktívum + zdieľané riziko + šaría dohľad"
+      }), ". Sukuk je ich „dlhopis“, tokenizácia a smart contract sú technická vrstva nad ním, nie náhrada právneho rámca ani šaría schválenia. Malajzia, Turecko a Saudská Arábia používajú rovnaké pojmy, ale s rôznym akcentom, a preto treba trh a poradcu zvoliť vopred."]
     }), "\n", (0,jsx_runtime.jsx)(_components.h2, {
-      id: "sources",
-      children: "Sources"
+      id: "zdroje",
+      children: "Zdroje"
     }), "\n", (0,jsx_runtime.jsxs)(_components.p, {
       children: ["[1] ", (0,jsx_runtime.jsx)(_components.a, {
         href: "https://fintechnews.my/fintech-events-conference-forum-expo-malaysia/event/finweek-kuala-lumpur-2026/",
@@ -699,14 +699,14 @@ function _createMdxContent(props) {
     }), "\n", (0,jsx_runtime.jsxs)(_components.blockquote, {
       children: ["\n", (0,jsx_runtime.jsxs)(_components.p, {
         children: [(0,jsx_runtime.jsx)(_components.a, {
-          href: "/en/knifes/knifes_overview/KNIFE_OVERVIEW_BLOG_EN",
-          children: "⬅ KNIFES – Overview"
+          href: "/sk/knifes/knifes_overview/KNIFE_OVERVIEW_BLOG",
+          children: "⬅ KNIFES – Prehľad"
         }), " • ", (0,jsx_runtime.jsx)(_components.a, {
-          href: "/en/knifes/knifes_overview/KNIFE_OVERVIEW_LIST_EN",
-          children: "List"
+          href: "/sk/knifes/knifes_overview/KNIFE_OVERVIEW_LIST",
+          children: "Zoznam"
         }), " • ", (0,jsx_runtime.jsx)(_components.a, {
-          href: "/en/knifes/knifes_overview/KNIFE_OVERVIEW_DETAILS_EN",
-          children: "Details"
+          href: "/sk/knifes/knifes_overview/KNIFE_OVERVIEW_DETAILS",
+          children: "Detaily"
         })]
       }), "\n"]
     })]

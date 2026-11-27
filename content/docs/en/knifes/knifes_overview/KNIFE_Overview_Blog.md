@@ -15,7 +15,7 @@ fm_version_comment: ""
 id: "KNIFE_OVERVIEW_BLOG_EN"
 
 # Unikátne UUID – generuje skript
-guid: "31b672ab-100d-4b32-9a1f-c0f7d9a8c7e1"
+guid: "a65ca10d-3020-4d67-ab05-c7945942a2ba"
 
 
 # 🧭 CONTEXT ---------------------------------------------------------
@@ -69,7 +69,7 @@ locale: "en"
 # 🕒 LIFECYCLE --------------------------------------------------------
 
 # Dátum vytvorenia – generuje skript
-created: "2026-11-16"
+created: "2026-11-27"
 
 # Dátum poslednej úpravy – dopĺňa človek
 modified: ""
@@ -135,7 +135,7 @@ fm_reserved2: ""
 # 📰 KNIFE Overview – Blog
 
 <!-- fm-visible: start -->
-> **GUID:** `31b672ab-100d-4b32-9a1f-c0f7d9a8c7e1`
+> **GUID:** `a65ca10d-3020-4d67-ab05-c7945942a2ba`
 > **Status:** `backlog` · **Author:** Roman Kazička · **License:** CC-BY-NC-SA-4.0
 <!-- fm-visible: end -->
 
@@ -155,3 +155,4 @@ fm_reserved2: ""
 - **K000121_EN** — 2026-10-18 14:24 — [K000121 – Kernaro AI Hub: centralized AI access for teams](../K000121-Kernaro-AI-Hub/)
 - **K000122** — 2026-11-15 11:22 — [K000122 – Local audio transcription and AI on top, private and offline](../K000122-Local-Audio-Transcription/)
 - **K000123** — 2026-11-16 12:00 — [K000123 – Islamic finance for technologists: sukuk, tokenization and Shariah in practice (Finweek KL 2026)](../K000123-Islamic-Finance-Finweek-KL-2026/)
+- **K000124** — 2026-11-27 23:06 — [K000124 – Claude from Chat to API: Project, Thread, Code and enterprise roles (including Kernaro AI)](../K000124-Claude-Architecture-Project-Thread-Code-API/)

@@ -1,0 +1,127 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1215" width="1600" height="1215" font-family="DejaVu Sans, Arial, sans-serif">
+<defs><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#555"/></marker></defs>
+<rect width="1600" height="1215" fill="#FFFFFF"/>
+<text x="40" y="44" font-size="26" font-weight="bold" fill="#111">Claude — koncepčná architektúra (Chat · Project · Thread · Code · API)</text>
+<text x="40" y="70" font-size="14" fill="#555">Stav k 25. 11. 2026 · beta funkcie sa menia · zdroje v texte KNIFE</text>
+<rect x="30" y="90" width="1540" height="160" rx="14" fill="#F4F2EC" stroke="#B9B3A3" stroke-width="1.5"/>
+<text x="50" y="117" font-size="16" font-weight="bold" fill="#222">1 · ÚČET — jeden plán, jeden spoločný usage pool (Chat + Cowork + Code)</text>
+<rect x="50" y="130" width="360" height="100" rx="9" fill="#FFFFFF" stroke="#8A8470" stroke-width="1.5"/>
+<text x="64" y="153" font-size="15" font-weight="bold" fill="#111">Memory</text>
+<text x="64" y="175" font-size="13" fill="#333">účtová pamäť + zvlášť pamäť každého projektu</text>
+<text x="64" y="194" font-size="13" fill="#333">incognito chat = bez pamäte</text>
+<text x="64" y="213" font-size="13" fill="#333">(Code má vlastné: CLAUDE.md)</text>
+<rect x="430" y="130" width="360" height="100" rx="9" fill="#FFFFFF" stroke="#8A8470" stroke-width="1.5"/>
+<text x="444" y="153" font-size="15" font-weight="bold" fill="#111">Customize (claude.ai/customize)</text>
+<text x="444" y="175" font-size="13" fill="#333">Connectors (MCP) = prístup k dátam</text>
+<text x="444" y="194" font-size="13" fill="#333">Skills = ako robiť úlohu</text>
+<text x="444" y="213" font-size="13" fill="#333">Plugins = balík skills + connectors</text>
+<rect x="810" y="130" width="360" height="100" rx="9" fill="#FFFFFF" stroke="#8A8470" stroke-width="1.5"/>
+<text x="824" y="153" font-size="15" font-weight="bold" fill="#111">Scheduled tasks</text>
+<text x="824" y="175" font-size="13" fill="#333">plánované úlohy bežia v cloude</text>
+<text x="824" y="194" font-size="13" fill="#333">pokračujú aj s vypnutým počítačom</text>
+<text x="824" y="213" font-size="13" fill="#333">každý beh = nové sedenie</text>
+<rect x="1190" y="130" width="360" height="100" rx="9" fill="#FFFFFF" stroke="#8A8470" stroke-width="1.5"/>
+<text x="1204" y="153" font-size="15" font-weight="bold" fill="#111">Settings</text>
+<text x="1204" y="175" font-size="13" fill="#333">Privacy · Billing · Usage</text>
+<text x="1204" y="194" font-size="13" fill="#333">Usage credits, Auto-reload,</text>
+<text x="1204" y="213" font-size="13" fill="#333">mesačný limit výdavkov</text>
+<rect x="30" y="270" width="1540" height="190" rx="14" fill="#EAF1FB" stroke="#7FA4D6" stroke-width="1.5"/>
+<text x="50" y="297" font-size="16" font-weight="bold" fill="#222">2 · POVRCHY — kde s Claudom pracuješ</text>
+<rect x="50" y="310" width="330" height="125" rx="9" fill="#FFFFFF" stroke="#4F7FBF" stroke-width="1.5"/>
+<text x="64" y="333" font-size="15" font-weight="bold" fill="#111">Chat (claude.ai, appky)</text>
+<text x="64" y="355" font-size="13" fill="#333">myslenie, písanie, analýza</text>
+<text x="64" y="374" font-size="13" fill="#333">všetky plány vrátane Free</text>
+<rect x="420" y="310" width="330" height="125" rx="9" fill="#FFFFFF" stroke="#4F7FBF" stroke-width="1.5"/>
+<text x="434" y="333" font-size="15" font-weight="bold" fill="#111">Cowork</text>
+<text x="434" y="355" font-size="13" fill="#333">viackrokové nekódové úlohy</text>
+<text x="434" y="374" font-size="13" fill="#333">so súbormi a nástrojmi</text>
+<text x="434" y="393" font-size="13" fill="#333">zlučuje sa s chatom (od 16. 9. 2026)</text>
+<line x1="382" y1="372" x2="418" y2="372" stroke="#555" stroke-width="2" marker-end="url(#ar)" marker-start="url(#ar)"/>
+<rect x="790" y="310" width="755" height="125" rx="9" fill="#FFFFFF" stroke="#4F7FBF" stroke-width="1.5"/>
+<text x="804" y="333" font-size="15" font-weight="bold" fill="#111">Claude Code — softvérové inžinierstvo</text>
+<rect x="805" y="355" width="175" height="60" rx="9" fill="#F3F7FD" stroke="#7FA4D6" stroke-width="1.5"/>
+<text x="819" y="378" font-size="13" font-weight="bold" fill="#111">Terminál (CLI)</text>
+<rect x="995" y="355" width="175" height="60" rx="9" fill="#FFF4D6" stroke="#D49A00" stroke-width="1.5"/>
+<text x="1009" y="378" font-size="13" font-weight="bold" fill="#111">VS Code rozšírenie</text>
+<rect x="1185" y="355" width="155" height="60" rx="9" fill="#F3F7FD" stroke="#7FA4D6" stroke-width="1.5"/>
+<text x="1199" y="378" font-size="13" font-weight="bold" fill="#111">Desktop app</text>
+<rect x="1350" y="355" width="190" height="60" rx="9" fill="#F3F7FD" stroke="#7FA4D6" stroke-width="1.5"/>
+<text x="1364" y="378" font-size="13" font-weight="bold" fill="#111">Web / Cloud sessions</text>
+<text x="1070" y="428" font-size="11" text-anchor="middle" fill="#555" font-style="italic">rozšírenie obsahuje vlastnú kópiu CLI · funguje aj vo forkoch (Cursor, Kiro)</text>
+<rect x="30" y="485" width="1540" height="285" rx="14" fill="#EAF6EC" stroke="#7FBF8E" stroke-width="1.5"/>
+<text x="50" y="512" font-size="16" font-weight="bold" fill="#222">3 · ORGANIZÁCIA PRÁCE</text>
+<rect x="50" y="525" width="700" height="225" rx="9" fill="#FFFFFF" stroke="#4E9A5E" stroke-width="1.5"/>
+<text x="64" y="548" font-size="15" font-weight="bold" fill="#111">Klasický Project (chat / Cowork) — „priečinok“</text>
+<text x="64" y="570" font-size="13" fill="#333">inštrukcie projektu + súbory (knowledge) + vlastná pamäť projektu</text>
+<rect x="70" y="598" width="180" height="70" rx="9" fill="#F1FAF3" stroke="#4E9A5E" stroke-width="1.5"/>
+<text x="84" y="621" font-size="13" font-weight="bold" fill="#111">Chat 1</text>
+<text x="84" y="643" font-size="11" fill="#333">samostatná konverzácia</text>
+<text x="84" y="662" font-size="11" fill="#333">zdieľa inštrukcie + súbory</text>
+<rect x="270" y="598" width="180" height="70" rx="9" fill="#F1FAF3" stroke="#4E9A5E" stroke-width="1.5"/>
+<text x="284" y="621" font-size="13" font-weight="bold" fill="#111">Chat 2</text>
+<text x="284" y="643" font-size="11" fill="#333">samostatná konverzácia</text>
+<text x="284" y="662" font-size="11" fill="#333">zdieľa inštrukcie + súbory</text>
+<rect x="470" y="598" width="180" height="70" rx="9" fill="#F1FAF3" stroke="#4E9A5E" stroke-width="1.5"/>
+<text x="484" y="621" font-size="13" font-weight="bold" fill="#111">Chat 3</text>
+<text x="484" y="643" font-size="11" fill="#333">samostatná konverzácia</text>
+<text x="484" y="662" font-size="11" fill="#333">zdieľa inštrukcie + súbory</text>
+<text x="400" y="695" font-size="12" text-anchor="middle" fill="#555" font-style="italic">konverzácie sa medzi sebou nemiešajú, spoločný je len kontext projektu</text>
+<text x="400" y="718" font-size="12" text-anchor="middle" fill="#555" font-style="italic">vhodné na znalostnú prácu a opakovaný kontext</text>
+<rect x="780" y="525" width="765" height="225" rx="9" fill="#FFFFFF" stroke="#4E9A5E" stroke-width="1.5"/>
+<text x="794" y="548" font-size="15" font-weight="bold" fill="#111">Nový Project (beta, Code) — „z priečinka na konverzáciu“</text>
+<text x="794" y="570" font-size="13" fill="#333">Koordinátor = hlavný chat projektu; rozdelí cieľ na Thready a zloží výsledok</text>
+<rect x="800" y="598" width="180" height="70" rx="9" fill="#F1FAF3" stroke="#4E9A5E" stroke-width="1.5"/>
+<text x="814" y="621" font-size="13" font-weight="bold" fill="#111">Thread A</text>
+<text x="814" y="643" font-size="11" fill="#333">= plná Claude Code</text>
+<text x="814" y="662" font-size="11" fill="#333">cloud session, vlastná vetva</text>
+<rect x="1000" y="598" width="180" height="70" rx="9" fill="#F1FAF3" stroke="#4E9A5E" stroke-width="1.5"/>
+<text x="1014" y="621" font-size="13" font-weight="bold" fill="#111">Thread B</text>
+<text x="1014" y="643" font-size="11" fill="#333">= plná Claude Code</text>
+<text x="1014" y="662" font-size="11" fill="#333">cloud session, vlastná vetva</text>
+<rect x="1200" y="598" width="180" height="70" rx="9" fill="#F1FAF3" stroke="#4E9A5E" stroke-width="1.5"/>
+<text x="1214" y="621" font-size="13" font-weight="bold" fill="#111">Thread C</text>
+<text x="1214" y="643" font-size="11" fill="#333">= plná Claude Code</text>
+<text x="1214" y="662" font-size="11" fill="#333">cloud session, vlastná vetva</text>
+<text x="1160" y="695" font-size="12" text-anchor="middle" fill="#555" font-style="italic">Thready bežia paralelne v cloude · merge konflikty riešiš ako pri PR</text>
+<text x="1160" y="718" font-size="12" text-anchor="middle" fill="#555" font-style="italic">míňajú limity rýchlejšie</text>
+<line x1="345" y1="436" x2="345" y2="523" stroke="#555" stroke-width="2" marker-end="url(#ar)"/>
+<line x1="700" y1="436" x2="700" y2="523" stroke="#555" stroke-width="2" marker-end="url(#ar)"/>
+<line x1="1170" y1="436" x2="1170" y2="523" stroke="#555" stroke-width="2" marker-end="url(#ar)"/>
+<rect x="30" y="790" width="1540" height="110" rx="14" fill="#FFF6E5" stroke="#E0B66A" stroke-width="1.5"/>
+<text x="50" y="817" font-size="16" font-weight="bold" fill="#222">4 · VÝSTUPY</text>
+<rect x="50" y="825" width="480" height="60" rx="9" fill="#FFFFFF" stroke="#C9942E" stroke-width="1.5"/>
+<text x="64" y="848" font-size="14" font-weight="bold" fill="#111">Artifacts</text>
+<text x="64" y="870" font-size="12" fill="#333">živé stránky, dokumenty, tabuľky; zdieľateľné</text>
+<rect x="560" y="825" width="480" height="60" rx="9" fill="#FFFFFF" stroke="#C9942E" stroke-width="1.5"/>
+<text x="574" y="848" font-size="14" font-weight="bold" fill="#111">Súbory: MD + img/ (PNG/SVG)</text>
+<text x="574" y="870" font-size="12" fill="#333">KNIFE pipeline, verzovanie v gite</text>
+<rect x="1070" y="825" width="475" height="60" rx="9" fill="#FFFFFF" stroke="#C9942E" stroke-width="1.5"/>
+<text x="1084" y="848" font-size="14" font-weight="bold" fill="#111">Git: vetva → Pull Request</text>
+<text x="1084" y="870" font-size="12" fill="#333">výstup Threadov a Claude Code</text>
+<line x1="345" y1="752" x2="345" y2="823" stroke="#555" stroke-width="2" marker-end="url(#ar)"/>
+<line x1="1250" y1="752" x2="1250" y2="823" stroke="#555" stroke-width="2" marker-end="url(#ar)"/>
+<rect x="30" y="920" width="1540" height="275" rx="14" fill="#F1ECFA" stroke="#A58FD6" stroke-width="1.5"/>
+<text x="50" y="947" font-size="16" font-weight="bold" fill="#222">5 · VÝVOJÁRI — Claude Platform (API, Agent SDK, Managed Agents)</text>
+<rect x="50" y="960" width="470" height="100" rx="9" fill="#FFFFFF" stroke="#7C5CC4" stroke-width="1.5"/>
+<text x="64" y="983" font-size="15" font-weight="bold" fill="#111">Messages API</text>
+<text x="64" y="1005" font-size="13" fill="#333">priamy prístup k modelu</text>
+<text x="64" y="1024" font-size="13" fill="#333">vlastný agentný loop a nástroje</text>
+<text x="64" y="1043" font-size="13" fill="#333">najviac kontroly, najviac práce</text>
+<rect x="575" y="960" width="470" height="100" rx="9" fill="#FFFFFF" stroke="#7C5CC4" stroke-width="1.5"/>
+<text x="589" y="983" font-size="15" font-weight="bold" fill="#111">Agent SDK (Python / TypeScript)</text>
+<text x="589" y="1005" font-size="13" fill="#333">rovnaký engine ako Claude Code</text>
+<text x="589" y="1024" font-size="13" fill="#333">beží lokálne u teba</text>
+<text x="589" y="1043" font-size="13" fill="#333">skills, MCP, subagenty</text>
+<rect x="1100" y="960" width="445" height="100" rx="9" fill="#FFFFFF" stroke="#7C5CC4" stroke-width="1.5"/>
+<text x="1114" y="983" font-size="15" font-weight="bold" fill="#111">Managed Agents (beta)</text>
+<text x="1114" y="1005" font-size="13" fill="#333">hosted REST API, sandbox + sessions</text>
+<text x="1114" y="1024" font-size="13" fill="#333">dlhé/asynchrónne úlohy</text>
+<text x="1114" y="1043" font-size="13" fill="#333">tokeny + $0.08 / session-hodina</text>
+<line x1="522" y1="1010" x2="573" y2="1010" stroke="#555" stroke-width="2" marker-end="url(#ar)"/>
+<line x1="1047" y1="1010" x2="1098" y2="1010" stroke="#555" stroke-width="2" marker-end="url(#ar)"/>
+<text x="547" y="1090" font-size="12" text-anchor="middle" fill="#555" font-style="italic">viac abstrakcie →</text>
+<text x="1072" y="1090" font-size="12" text-anchor="middle" fill="#555" font-style="italic">menej práce s infraštruktúrou →</text>
+<rect x="50" y="1110" width="1495" height="65" rx="9" fill="#FFFFFF" stroke="#7C5CC4" stroke-width="1.5"/>
+<text x="64" y="1133" font-size="14" font-weight="bold" fill="#111">MCP — jednotný štandard pripojenia nástrojov a dát</text>
+<text x="64" y="1155" font-size="12" fill="#333">rovnaké servery použiješ v Chate (Connectors), v Claude Code aj v SDK / Managed Agents</text>
+</svg>

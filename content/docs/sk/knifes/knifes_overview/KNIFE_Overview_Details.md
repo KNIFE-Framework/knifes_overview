@@ -15,7 +15,7 @@ fm_version_comment: ""
 id: "KNIFE_OVERVIEW_DETAILS"
 
 # Unikátne UUID – generuje skript
-guid: "15e9f211-fa63-4f27-a629-652fb4d09001"
+guid: "4962f431-d894-4389-a558-896671e92609"
 
 
 # 🧭 CONTEXT ---------------------------------------------------------
@@ -69,7 +69,7 @@ locale: "sk"
 # 🕒 LIFECYCLE --------------------------------------------------------
 
 # Dátum vytvorenia – generuje skript
-created: "2026-11-27"
+created: "2026-12-05"
 
 # Dátum poslednej úpravy – dopĺňa človek
 modified: ""
@@ -135,7 +135,7 @@ fm_reserved2: ""
 # 📊 KNIFE Overview – Details
 
 <!-- fm-visible: start -->
-> **GUID:** `15e9f211-fa63-4f27-a629-652fb4d09001`
+> **GUID:** `4962f431-d894-4389-a558-896671e92609`
 > **Status:** `backlog` · **Author:** Roman Kazička · **License:** CC-BY-NC-SA-4.0
 <!-- fm-visible: end -->
 
@@ -147,6 +147,9 @@ fm_reserved2: ""
 | REF-UAT-001 | [REF-UAT-001 – Postup pre presun zmien z vetvy FIX do UAT](../K000026-knife-framework-pre-vyvoj-a-ucenie-sa-libreoffice-python/) | 2025-10-05 | inprogress | top |
 | K1000999 | [K1000999 – KNIFE – Test script-created instance](../K1000999/) | 2025-11-23 16:35 | backlog |  |
 | K000999 | [K000999 – KNIFE – Test script-created instance](../K000999/) | 2025-11-22 22:22 | backlog |  |
+| K000127 | [K000127 – AI video: porovnanie nástrojov](../K000127-AI-Video-Porovnanie-Nastrojov/) | 2026-12-05 10:51 | inProgress |  |
+| K000126 | [K000126 – Video s Gemini: Veo, Flow a Gemini app](../K000126-Video-s-Gemini-Veo-Flow/) | 2026-12-05 10:51 | inProgress |  |
+| K000125 | [K000125 – Tvorba videí s Claude: praktický minikurz](../K000125-Video-s-Claude-Minikurz/) | 2026-12-05 10:51 | inProgress |  |
 | K000124 | [K000124 – Claude od Chatu po API: Project, Thread, Code a enterprise roly (vrátane Kernaro AI)](../K000124-Claude-Architektura-Project-Thread-Code-API/) | 2026-11-27 23:06 | done | medium |
 | K000123 | [K000123 – Islamské financie pre technikov: sukuk, tokenizácia a šaría v praxi (Finweek KL 2026)](../K000123-Islamske-Financie-Finweek-KL-2026/) | 2026-11-16 12:00 | done | medium |
 | K000122 | [K000122 – Lokálny prepis zvuku a AI nad ním, súkromne a offline](../K000122-Local-Audio-Transcription/) | 2026-11-15 11:22 | done |  |

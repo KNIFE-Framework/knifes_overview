@@ -15,7 +15,7 @@ fm_version_comment: ""
 id: "KNIFE_OVERVIEW_DETAILS_EN"
 
 # Unikátne UUID – generuje skript
-guid: "ccdfb72f-23fa-45c1-9f3f-2d7c859cd095"
+guid: "de870f97-1413-4b33-aef3-ad0f84bbedea"
 
 
 # 🧭 CONTEXT ---------------------------------------------------------
@@ -69,7 +69,7 @@ locale: "en"
 # 🕒 LIFECYCLE --------------------------------------------------------
 
 # Dátum vytvorenia – generuje skript
-created: "2026-11-27"
+created: "2026-12-05"
 
 # Dátum poslednej úpravy – dopĺňa človek
 modified: ""
@@ -135,7 +135,7 @@ fm_reserved2: ""
 # 📊 KNIFE Overview – Details
 
 <!-- fm-visible: start -->
-> **GUID:** `ccdfb72f-23fa-45c1-9f3f-2d7c859cd095`
+> **GUID:** `de870f97-1413-4b33-aef3-ad0f84bbedea`
 > **Status:** `backlog` · **Author:** Roman Kazička · **License:** CC-BY-NC-SA-4.0
 <!-- fm-visible: end -->
 
@@ -144,6 +144,9 @@ fm_reserved2: ""
 
 | ID | Title | Created | Status | Priority |
 |---|---|---|---|---|
+| K000127 | [K000127 – AI video: tool comparison](../K000127-AI-Video-Tool-Comparison/) | 2026-12-05 10:59 | inProgress |  |
+| K000126 | [K000126 – Video with Gemini: Veo, Flow and the Gemini app](../K000126-Video-with-Gemini-Veo-Flow/) | 2026-12-05 10:59 | inProgress |  |
+| K000125 | [K000125 – Making videos with Claude: a practical mini-course](../K000125-Video-with-Claude-Minicourse/) | 2026-12-05 10:59 | inProgress |  |
 | K000124 | [K000124 – Claude from Chat to API: Project, Thread, Code and enterprise roles (including Kernaro AI)](../K000124-Claude-Architecture-Project-Thread-Code-API/) | 2026-11-27 23:06 | done | medium |
 | K000123 | [K000123 – Islamic finance for technologists: sukuk, tokenization and Shariah in practice (Finweek KL 2026)](../K000123-Islamic-Finance-Finweek-KL-2026/) | 2026-11-16 12:00 | done | medium |
 | K000122 | [K000122 – Local audio transcription and AI on top, private and offline](../K000122-Local-Audio-Transcription/) | 2026-11-15 11:22 | done |  |

@@ -1,0 +1,11 @@
+"use strict";
+(globalThis["webpackChunkknife_preview"] = globalThis["webpackChunkknife_preview"] || []).push([[37113],{
+
+/***/ 98396:
+/***/ ((module) => {
+
+module.exports = /*#__PURE__*/JSON.parse('{"tag":{"label":"video","permalink":"/doc-tags/video","allTagsPath":"/doc-tags","count":6,"items":[{"id":"en/knifes/K000125-Video-with-Claude-Minicourse/K000125","title":"K000125 – Making videos with Claude: a practical mini-course","description":"Two paths for making video with Claude (video as code vs. generative video), tools, workflow, risks and exercises.","permalink":"/en/knifes/K000125-Video-with-Claude-Minicourse/"},{"id":"sk/knifes/K000125-Video-s-Claude-Minikurz/K000125","title":"K000125 – Tvorba videí s Claude: praktický minikurz","description":"Dve cesty tvorby videa s Claude (video ako kód vs. generatívne video), nástroje, postup, riziká a cvičenia.","permalink":"/sk/knifes/K000125-Video-s-Claude-Minikurz/"},{"id":"sk/knifes/K000126-Video-s-Gemini-Veo-Flow/K000126","title":"K000126 – Video s Gemini: Veo, Flow a Gemini app","description":"Priamočiara cesta na krátke cartoon klipy cez Gemini, Veo a Flow: vstupy, orientačné ceny, postup a riziká.","permalink":"/sk/knifes/K000126-Video-s-Gemini-Veo-Flow/"},{"id":"en/knifes/K000126-Video-with-Gemini-Veo-Flow/K000126","title":"K000126 – Video with Gemini: Veo, Flow and the Gemini app","description":"The straightforward path to short cartoon clips with Gemini, Veo and Flow: entry points, indicative prices, workflow and risks.","permalink":"/en/knifes/K000126-Video-with-Gemini-Veo-Flow/"},{"id":"sk/knifes/K000127-AI-Video-Porovnanie-Nastrojov/K000127","title":"K000127 – AI video: porovnanie nástrojov","description":"Prehľad a rozhodovacie pravidlo: Claude, Gemini, Higgsfield, Runway, Kling, Sora, HeyGen a kombinácie.","permalink":"/sk/knifes/K000127-AI-Video-Porovnanie-Nastrojov/"},{"id":"en/knifes/K000127-AI-Video-Tool-Comparison/K000127","title":"K000127 – AI video: tool comparison","description":"Overview and decision rule: Claude, Gemini, Higgsfield, Runway, Kling, Sora, HeyGen and combinations.","permalink":"/en/knifes/K000127-AI-Video-Tool-Comparison/"}],"unlisted":false}}');
+
+/***/ })
+
+}]);

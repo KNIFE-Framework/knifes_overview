@@ -292,7 +292,8 @@ def build_overview_fm(fm_core_text: str, *,
                       title: str,
                       locale: str,
                       guid: Optional[str] = None,
-                      slug: Optional[str] = None) -> str:
+                      slug: Optional[str] = None,
+                      created: Optional[str] = None) -> str:
     """
     Kopíruje FM z FM-Core.md a dosadí len:
     id, guid, title, locale, created.
@@ -310,7 +311,7 @@ def build_overview_fm(fm_core_text: str, *,
     fm_out = replace_fm_kv_line(fm_out, 'guid', guid)
     fm_out = replace_fm_kv_line(fm_out, 'title', title)
     fm_out = replace_fm_kv_line(fm_out, 'locale', locale)
-    fm_out = replace_fm_kv_line(fm_out, 'created', today)
+    fm_out = replace_fm_kv_line(fm_out, 'created', created or today)
     # Safety: ensure no sidebar_label remains in FM (we rely on title in sidebars)
     fm_out = remove_fm_key_lines(fm_out, 'sidebar_label')
     fm_out = remove_fm_key_lines(fm_out, 'slug')
@@ -467,11 +468,16 @@ def main():
 
     any_change = False
     for pg in pages:
+        # guid a dátum vytvorenia sa nemenia: prevezmú sa z existujúceho súboru
+        old_fm = fm_to_dict(extract_first_fm_block_raw(read_text(pg['file']))) if os.path.exists(pg['file']) else {}
+
         fm_raw = build_overview_fm(
             fm_core_text,
             page_id=pg['id'],
             title=pg['title'],
             locale=args.locale,
+            guid=str(old_fm.get('guid') or '') or None,
+            created=str(old_fm.get('created') or '') or None,
         )
 
         # render page-specific content (blog/list/details)

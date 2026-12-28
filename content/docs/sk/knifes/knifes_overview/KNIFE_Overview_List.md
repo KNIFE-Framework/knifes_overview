@@ -145,6 +145,8 @@ fm_reserved2: ""
 - **REF-UAT-001** · [REF-UAT-001 – Postup pre presun zmien z vetvy FIX do UAT](../K000026-knife-framework-pre-vyvoj-a-ucenie-sa-libreoffice-python/) · _inprogress_ · top
 - **K1000999** · [K1000999 – KNIFE – Test script-created instance](../K1000999/) · _backlog_ · -
 - **K000999** · [K000999 – KNIFE – Test script-created instance](../K000999/) · _backlog_ · -
+- **K000129** · [K000129 – Claude skilly: osobný alebo projektový, a kto vyhrá](../K000129-claude-skilly-osobny-alebo-projektovy/) · _inProgress_ · -
+- **K000128** · [K000128 – Hybridná AI: lokálne a externé LLM (Ollama, LM Studio, OpenCode)](../K000128-hybridna-ai-lokalne-a-externe-llm/) · _inProgress_ · -
 - **K000127** · [K000127 – AI video: porovnanie nástrojov](../K000127-AI-Video-Porovnanie-Nastrojov/) · _inProgress_ · -
 - **K000126** · [K000126 – Video s Gemini: Veo, Flow a Gemini app](../K000126-Video-s-Gemini-Veo-Flow/) · _inProgress_ · -
 - **K000125** · [K000125 – Tvorba videí s Claude: praktický minikurz](../K000125-Video-s-Claude-Minikurz/) · _inProgress_ · -

@@ -66,3 +66,7 @@ build/
 /.docusaurus/
 .docusaurus/
 /.docusaurus/
+
+# Pracovné podklady, nepatria do verejného repozitára
+content/docs/sk/knifes/_unclasified/
+content/docs/sk/knifes/Resources/CC-structure/

@@ -446,8 +446,8 @@ function concatDocumentPath(pathItems){return pathItems.join(" › ");}
           "position": "right"
         },
         {
-          "href": "https://github.com/KNIFE-Framework/knifes_overview/commit/31d72bb",
-          "label": "Release 31d72bb • 31d72bb",
+          "href": "https://github.com/KNIFE-Framework/knifes_overview/commit/2d60d36",
+          "label": "Release 2d60d36 • 2d60d36",
           "position": "right"
         }
       ],
@@ -455,7 +455,7 @@ function concatDocumentPath(pathItems){return pathItems.join(" › ");}
     },
     "footer": {
       "style": "dark",
-      "copyright": "\n  <div style=\"text-align:center;\">\n    © 2026 SystemThinking<br/>\n    🔖 Release: <strong>31d72bb</strong><br/>\n    💡 Commit: <code>31d72bb</code><br/>\n    🕒 Build: 2026-12-29 20:16:51 UTC\n  </div>\n",
+      "copyright": "\n  <div style=\"text-align:center;\">\n    © 2026 SystemThinking<br/>\n    🔖 Release: <strong>2d60d36</strong><br/>\n    💡 Commit: <code>2d60d36</code><br/>\n    🕒 Build: 2026-12-29 20:26:52 UTC\n  </div>\n",
       "links": []
     },
     "prism": {

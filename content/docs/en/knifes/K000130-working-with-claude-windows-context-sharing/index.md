@@ -218,7 +218,34 @@ Claude can be opened in a browser, on a phone, in a desktop app, in VS Code and 
 
 ![Claude edits files, a commit is made, push sends it to GitHub, where GitHub Actions can run a program](./img/push.png)
 
-If an AI agent solves a repeating process on every run, you depend on whether its server is up, what it costs and whether it behaves as it did yesterday. **Let AI help you build the process; run it as an ordinary program** that can be tested and run on your own resources too. Otherwise we become voluntary hostages.
+Today it is fashionable to put AI agents everywhere, often without a deeper analysis of the context. [CAA (Context Aware Approach)](../K000103-CAA_IN_SDLC/index.md) goes the other way: **understand the context first, then choose the solution.** Analysis often shows that you do not need an agent that decides anew on every run. An application is enough, one that AI helps to generate and that then runs without depending on an AI model.
+
+| | AI agent on every run | Application built with AI's help |
+|---|---|---|
+| When the model is unavailable or gets more expensive | the work stops or costs more | the application keeps running, unchanged |
+| Behaviour | may differ between runs | same input gives same output, if designed so |
+| Verification | has to be monitored continuously | can be tested and the code read |
+| When it makes sense | inputs vary and need judgement | the procedure is known and repeats |
+
+:::caution In short
+let AI help you build the process; run it as an ordinary program that can be tested and run on your own resources too. Otherwise we become voluntary hostages.
+:::
+
+### Digital workers and our responsibility
+
+AI agents are digital workers, and **we are 100% responsible for them.** If we delegate work to outside workers, we must be able to answer:
+
+| Question | Where to start |
+|---|---|
+| How do we vet them? | who operates them, on what terms, a trial on a task with a known result |
+| How do we find out what they do? | activity logs, change history (Git), approval of sensitive steps |
+| Do they work only for us? | where the data goes, what it may be used for, what they can access |
+
+:::caution Remember
+We do not hire a person without checks, a contract and assigned permissions. A digital worker deserves at least the same.
+:::
+
+This is a major topic, especially for the **management of organisations** and the **management of software development (SDLC)**.
 
 ## ✅ Value / Summary
 

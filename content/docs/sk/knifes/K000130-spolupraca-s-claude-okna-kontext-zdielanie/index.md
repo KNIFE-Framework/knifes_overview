@@ -218,7 +218,34 @@ Claude sa dá otvoriť v prehliadači, v mobile, v aplikácii na počítači, vo
 
 ![Claude upraví súbory, vznikne commit, push ho pošle na GitHub a tam môže GitHub Actions spustiť program](./img/push.png)
 
-Ak opakovaný proces pri každom behu rieši AI agent, závisíš od toho, či jeho server beží, koľko stojí a či sa správa rovnako ako včera. **AI nech proces pomôže postaviť; spúšťaj ho ako obyčajný program,** ktorý sa dá otestovať a spustiť aj na vlastných zdrojoch. Inak sa staneme dobrovoľnými rukojemníkmi.
+Dnes je móda dávať AI agentov všade, často bez hlbšej analýzy kontextu. [CAA (Context Aware Approach)](../K000103-CAA_IN_SDLC/index.md) ide opačne: **najprv pochop kontext, potom vyber riešenie.** Po analýze sa často ukáže, že netreba agenta, ktorý pri každom behu znova rozhoduje. Stačí aplikácia, ktorú AI pomôže vygenerovať a ktorá potom beží bez závislosti od AI modelu.
+
+| | AI agent pri každom behu | Aplikácia vytvorená s pomocou AI |
+|---|---|---|
+| Keď model nie je dostupný alebo zdražie | práca sa zastaví alebo stojí viac | aplikácia beží ďalej, bez zmeny |
+| Správanie | môže sa medzi behmi líšiť | rovnaký vstup dá rovnaký výstup, ak je tak navrhnutá |
+| Overenie | treba sledovať priebežne | dá sa otestovať a prečítať kód |
+| Kedy dáva zmysel | vstupy sú premenlivé a vyžadujú úsudok | postup je známy a opakuje sa |
+
+:::caution Stručne
+AI nech proces pomôže postaviť; spúšťaj ho ako obyčajný program, ktorý sa dá otestovať a spustiť aj na vlastných zdrojoch. Inak sa staneme dobrovoľnými rukojemníkmi.
+:::
+
+### Digitálni pracovníci a naša zodpovednosť
+
+AI agenti sú digitálni pracovníci a **zodpovedáme za nich na 100 %.** Ak si prácu necháme robiť cudzími pracovníkmi, musíme vedieť odpovedať:
+
+| Otázka | Čím začať |
+|---|---|
+| Ako ich preveríme? | kto ich prevádzkuje, za akých podmienok, skúška na úlohe so známym výsledkom |
+| Ako zistíme, čo vykonávajú? | záznamy o činnosti, história zmien (Git), schvaľovanie citlivých krokov |
+| Pracujú len pre nás? | kam odchádzajú údaje, na čo sa smú použiť, ku čomu majú prístup |
+
+:::caution Zapamätaj si
+Ľudského pracovníka neprijmeme bez preverenia, zmluvy a pridelených práv. Digitálny si zaslúži aspoň to isté.
+:::
+
+Je to veľká téma najmä pre **manažment organizácií** a **manažment vývoja softvéru (SDLC)**.
 
 ## ✅ Hodnota / Zhrnutie
 

@@ -188,6 +188,19 @@ function _createMdxContent(props) {
           }), (0,jsx_runtime.jsx)(_components.td, {})]
         }), (0,jsx_runtime.jsxs)(_components.tr, {
           children: [(0,jsx_runtime.jsx)(_components.td, {
+            children: "K000131"
+          }), (0,jsx_runtime.jsx)(_components.td, {
+            children: (0,jsx_runtime.jsx)(_components.a, {
+              href: "../K000131-obs-virtualna-kamera-teams/",
+              children: "K000131 – OBS virtuálna kamera v Teams"
+            })
+          }), (0,jsx_runtime.jsx)(_components.td, {
+            children: "2026-12-29"
+          }), (0,jsx_runtime.jsx)(_components.td, {
+            children: "inProgress"
+          }), (0,jsx_runtime.jsx)(_components.td, {})]
+        }), (0,jsx_runtime.jsxs)(_components.tr, {
+          children: [(0,jsx_runtime.jsx)(_components.td, {
             children: "K000130"
           }), (0,jsx_runtime.jsx)(_components.td, {
             children: (0,jsx_runtime.jsx)(_components.a, {

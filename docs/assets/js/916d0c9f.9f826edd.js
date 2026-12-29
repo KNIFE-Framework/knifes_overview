@@ -1056,6 +1056,13 @@ function _createMdxContent(props) {
         })]
       }), "\n", (0,jsx_runtime.jsxs)(_components.li, {
         children: [(0,jsx_runtime.jsx)(_components.strong, {
+          children: "K000131"
+        }), " — 2026-12-29 — ", (0,jsx_runtime.jsx)(_components.a, {
+          href: "../K000131-obs-virtualna-kamera-teams/",
+          children: "K000131 – OBS virtuálna kamera v Teams"
+        })]
+      }), "\n", (0,jsx_runtime.jsxs)(_components.li, {
+        children: [(0,jsx_runtime.jsx)(_components.strong, {
           children: "K000999"
         }), " — 2025-11-22 22:22 — ", (0,jsx_runtime.jsx)(_components.a, {
           href: "../K000999/",

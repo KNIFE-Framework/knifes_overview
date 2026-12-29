@@ -251,6 +251,15 @@ function _createMdxContent(props) {
         }), " · -"]
       }), "\n", (0,jsx_runtime.jsxs)(_components.li, {
         children: [(0,jsx_runtime.jsx)(_components.strong, {
+          children: "K000131"
+        }), " · ", (0,jsx_runtime.jsx)(_components.a, {
+          href: "../K000131-obs-virtualna-kamera-teams/",
+          children: "K000131 – OBS virtuálna kamera v Teams"
+        }), " · ", (0,jsx_runtime.jsx)(_components.em, {
+          children: "inProgress"
+        }), " · -"]
+      }), "\n", (0,jsx_runtime.jsxs)(_components.li, {
+        children: [(0,jsx_runtime.jsx)(_components.strong, {
           children: "K000130"
         }), " · ", (0,jsx_runtime.jsx)(_components.a, {
           href: "../K000130-spolupraca-s-claude-okna-kontext-zdielanie/",

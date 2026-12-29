@@ -142,6 +142,7 @@ fm_reserved2: ""
 [📰 Blog](./KNIFE_Overview_Blog.md) | **[🗂 List](./KNIFE_Overview_List.md)** | [📊 Details](./KNIFE_Overview_Details.md) | [↩️ KNIFES](../index.md)
 
 
+- **K000130** · [K000130 – Working with Claude: windows, context and sharing](../K000130-working-with-claude-windows-context-sharing/) · _inProgress_ · -
 - **K000129** · [K000129 – Claude skills: personal or project, and which one wins](../K000129-Claude-Skills-Personal-or-Project/) · _done_ · -
 - **K000127** · [K000127 – AI video: tool comparison](../K000127-AI-Video-Tool-Comparison/) · _inProgress_ · -
 - **K000126** · [K000126 – Video with Gemini: Veo, Flow and the Gemini app](../K000126-Video-with-Gemini-Veo-Flow/) · _inProgress_ · -

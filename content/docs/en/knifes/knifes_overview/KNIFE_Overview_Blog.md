@@ -160,3 +160,4 @@ fm_reserved2: ""
 - **K000126** — 2026-12-05 10:59 — [K000126 – Video with Gemini: Veo, Flow and the Gemini app](../K000126-Video-with-Gemini-Veo-Flow/)
 - **K000127** — 2026-12-05 10:59 — [K000127 – AI video: tool comparison](../K000127-AI-Video-Tool-Comparison/)
 - **K000129** — 2026-12-28 22:04 — [K000129 – Claude skills: personal or project, and which one wins](../K000129-Claude-Skills-Personal-or-Project/)
+- **K000130** — 2026-12-29 — [K000130 – Working with Claude: windows, context and sharing](../K000130-working-with-claude-windows-context-sharing/)

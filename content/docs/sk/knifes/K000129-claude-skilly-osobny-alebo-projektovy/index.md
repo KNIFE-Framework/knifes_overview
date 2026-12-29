@@ -75,7 +75,7 @@ created: "2026-12-28 21:23"
 modified: "2026-12-28 21:23"
 
 # Stav dokumentu – default "backlog"
-status: "inProgress"
+status: "done"
 
 # Viditeľnosť – default "public"
 privacy: "public"
@@ -137,10 +137,6 @@ fm_reserved2: ""
 > **KNIFE** – Knowledge In Friendly Examples
 > **Úroveň:** Beginner
 > **Tagy:** `claude-code` `skills` `konfiguracia` `guide`
-
-:::caution In Progress
-This article is being actively worked on. Content may be incomplete or subject to change.
-:::
 
 ## 🎯 Čo rieši (účel, cieľ)
 

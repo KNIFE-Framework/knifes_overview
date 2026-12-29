@@ -144,6 +144,7 @@ fm_reserved2: ""
 
 | ID | Title | Created | Status | Priority |
 |---|---|---|---|---|
+| K000129 | [K000129 – Claude skills: personal or project, and which one wins](../K000129-Claude-Skills-Personal-or-Project/) | 2026-12-28 22:04 | done |  |
 | K000127 | [K000127 – AI video: tool comparison](../K000127-AI-Video-Tool-Comparison/) | 2026-12-05 10:59 | inProgress |  |
 | K000126 | [K000126 – Video with Gemini: Veo, Flow and the Gemini app](../K000126-Video-with-Gemini-Veo-Flow/) | 2026-12-05 10:59 | inProgress |  |
 | K000125 | [K000125 – Making videos with Claude: a practical mini-course](../K000125-Video-with-Claude-Minicourse/) | 2026-12-05 10:59 | inProgress |  |

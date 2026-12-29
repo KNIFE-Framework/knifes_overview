@@ -48,23 +48,24 @@ type: "guide"                    # guide | case | tutorial ...
 ---
 ```
 
-Scaffold tool instead of hand-typing: `core/scripts/tools/new_item_instance.py`
+## Tooling: `knife.py` (shared standard with KNIFE Starter)
+
 ```bash
-python3 core/scripts/tools/new_item_instance.py \
-  --type knife --config config/knifes/knifes_config.yml \
-  --id K000118 --name slug-without-the-id-prefix --locale sk --dry-run
+python3 knife.py new knife "Short name"              # next free ID
+python3 knife.py new knife "Short name" --locale en --id K000132   # same ID as SK
+python3 knife.py dev                                 # live preview
+python3 knife.py build                               # full build
+python3 knife.py overview                            # regenerate overviews
+python3 knife.py check                               # content check, read-only
 ```
-**`--name` must NOT repeat the `--id`** — the tool prepends `--id` to
-`--name` itself to build the folder name. Passing `--name K000118-slug`
-produces a wrong doubled folder like `K000118-K000118-slug`; pass just
-`slug` (or `Slug-Words`) and it becomes `K000118-Slug-Words`. Also note
-the config path is `config/knifes/knifes_config.yml` (plural
-"knifes"), not `config/knife/...`. Drop `--dry-run` once the output
-looks right. `--exists {error,skip,replace}` controls what happens if
-the folder already exists. The scaffolded `index.md` also drops an
-unused `index_en.md` stub next to it — delete that, English
-translations live in the separate `content/docs/en/knifes/` tree, not
-as a sibling file (verified: K000116, K000117 have no such sibling).
+- The name must not repeat the ID. After `new`, check `title` and `category`.
+- SK and EN versions share one `id`; `guid` is unique per file.
+- Shared files (`knife.py`, `core/scripts/tools/{knife_check,base_fm,knife_overview_generate}.py`)
+  are changed in KNIFE-Starter first and then copied here.
+- This repo sets `diary: "false"` in `config/global.yml`; after cloning run
+  `git config knife.platform true`.
+- The Makefile stays for what `knife.py` does not cover (sthdf, thesis, dashboard,
+  know_myself, deploy/worktree, FM audit).
 
 ## Body structure convention
 
@@ -151,7 +152,7 @@ linking it live, render one locally, e.g.:
 
 Two independent, non-overlapping GitHub Actions workflows:
 - `.github/workflows/deploy.yml` — **push to `main`** auto-triggers a
-  Docusaurus build (`make build`), deploys to the `gh-pages-docusaurus`
+  Docusaurus build (`python3 knife.py build --fast`), deploys to the `gh-pages-docusaurus`
   branch (`/docs`). This is the one that matters for this site.
 - `.github/workflows/pages.yml` — push to `dev` triggers a **separate,
   legacy MkDocs** pipeline. Different tool, different branch, not

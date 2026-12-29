@@ -7,7 +7,9 @@ Bez YAML knižníc, všetko cez čistý text.
 """
 
 import datetime
+import os
 import shutil
+import subprocess
 from pathlib import Path
 from typing import Dict, Any, Optional, List
 
@@ -171,10 +173,29 @@ def _generate_title(rel_path: Path) -> str:
     return title.strip() or "Untitled"
 
 
+PLACEHOLDER_AUTHOR = "Tvoje meno"
+REPO = Path(__file__).resolve().parents[3]
+
+
+def local_author() -> str:
+    """Autor obsahu: KNIFE_AUTHOR, potom config/global.yml, potom git config user.name."""
+    config = REPO / "config" / "global.yml"
+    name = os.environ.get("KNIFE_AUTHOR", "").strip()
+    if not name and config.is_file():
+        name = str(parse_simple_yaml(config).get("author", "")).strip()
+    if not name or name == PLACEHOLDER_AUTHOR:
+        try:
+            name = subprocess.check_output(["git", "config", "user.name"], cwd=REPO, encoding="utf-8").strip()
+        except (OSError, subprocess.CalledProcessError):
+            name = ""
+    return name.replace('"', "")
+
+
 def _get_author_from_config(config: Dict[str, Any]) -> str:
-    defaults = config.get("defaults") or {}
-    author = defaults.get("author") or config.get("author") or ""
-    return str(author).strip()
+    author = local_author()
+    if not author:
+        raise SystemExit('Neviem, kto je autor. Nastav ho: git config user.name "Meno Priezvisko"')
+    return author
 
 
 def _replace_placeholders(lines: List[str], mapping: Dict[str, str]) -> None:
@@ -241,6 +262,11 @@ def build_fm_lines_for_file(
     locale = str(config.get("locale", "")).strip()
     if locale:
         _set_or_replace_fm_key(lines, "locale", _yaml_quote(locale))
+
+    settings = REPO / "config" / "global.yml"
+    license_name = str(parse_simple_yaml(settings).get("license", "")).strip() if settings.is_file() else ""
+    if license_name:
+        _set_or_replace_fm_key(lines, "license", _yaml_quote(license_name))
 
     # guid
     import uuid

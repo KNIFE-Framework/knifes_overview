@@ -31,6 +31,8 @@ from pathlib import Path
 from typing import Dict, List, Optional
 from typing import Tuple
 
+from base_fm import PLACEHOLDER_AUTHOR, local_author
+
 
 # ---------- helpers: doc route ----------
 def _href_to_doc_route(href: str) -> str:
@@ -155,7 +157,7 @@ def build_fm_visible(fmd: Dict[str, object]) -> str:
     guid = str(fmd.get('guid', ''))
     status = str(fmd.get('status', ''))
     author = str(fmd.get('author', ''))
-    license_ = str(fmd.get('license', 'CC-BY-NC-SA-4.0'))
+    license_ = str(fmd.get('license', 'CC-BY-4.0'))
     return (
         "<!-- fm-visible: start -->\n"
         f"> **GUID:** `{guid}`\n"
@@ -407,8 +409,8 @@ def main():
                             ctx['ORIGIN_SYSTEM'] = v
 
     # Defaults for placeholders (ENV > hardcoded fallback)
-    ctx.setdefault('AUTHOR', os.getenv('AUTHOR', os.getenv('USER', 'author')))
-    ctx.setdefault('LICENSE', os.getenv('LICENSE', 'CC-BY-NC-SA-4.0'))
+    ctx['AUTHOR'] = local_author() or PLACEHOLDER_AUTHOR
+    ctx.setdefault('LICENSE', os.getenv('LICENSE', 'CC-BY-4.0'))
     ctx.setdefault('RIGHTS_HOLDER_SYSTEM', os.getenv('RIGHTS_HOLDER_SYSTEM', 'CAA / KNIFE / LetItGrow'))
     ctx.setdefault('ORIGIN_SYSTEM', os.getenv('ORIGIN_SYSTEM', 'CAA'))
 

@@ -261,6 +261,5 @@ fm_reserved2: ""
 - **K000128** — 2026-12-10 21:14 — [K000128 – Hybridná AI: lokálne a externé LLM (Ollama, LM Studio, OpenCode)](../K000128-hybridna-ai-lokalne-a-externe-llm/)
 - **K000129** — 2026-12-28 21:23 — [K000129 – Claude skilly: osobný alebo projektový, a kto vyhrá](../K000129-claude-skilly-osobny-alebo-projektovy/)
 - **K000130** — 2026-12-29 — [K000130 – Spolupráca s Claude: okná, kontext a zdieľanie](../K000130-spolupraca-s-claude-okna-kontext-zdielanie/)
-- **K000999** — 2025-11-22 22:22 — [K000999 – KNIFE – Test script-created instance](../K000999/)
-- **K1000999** — 2025-11-23 16:35 — [K1000999 – KNIFE – Test script-created instance](../K1000999/)
+- **K000131** — 2026-12-29 — [K000131 – OBS virtuálna kamera v Teams](../K000131-obs-virtualna-kamera-teams/)
 - **REF-UAT-001** — 2025-10-05 — [REF-UAT-001 – Postup pre presun zmien z vetvy FIX do UAT](../K000026-knife-framework-pre-vyvoj-a-ucenie-sa-libreoffice-python/)

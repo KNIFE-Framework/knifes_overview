@@ -7,3 +7,5 @@ default_status: "backlog"
 default_privacy: "public"
 default_origin_system: "mix"
 config_version: "2025-11-02"
+# Denník zo správ commitov sa na tomto webe nezverejňuje
+diary: "false"

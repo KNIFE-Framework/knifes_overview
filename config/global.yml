@@ -9,3 +9,6 @@ default_origin_system: "mix"
 config_version: "2025-11-02"
 # Denník zo správ commitov sa na tomto webe nezverejňuje
 diary: "false"
+# Názov a verejná adresa webu
+site_title: "KNIFE Overview"
+site_url: "https://knifes.systemthinking.sk"

@@ -7,6 +7,7 @@ const {
   BUILD_DATE = '',
   GITHUB_REPO_URL = '',
   SITE_URL = 'https://knife-framework.github.io',
+  SITE_TITLE = 'KNIFE Overview',
   BASE_URL = '/knifes_overview/',
 } = process.env;
 
@@ -14,7 +15,7 @@ const commitLink =
   GITHUB_REPO_URL && COMMIT_SHA ? `${GITHUB_REPO_URL}/commit/${COMMIT_SHA}` : '';
 
 const config: Config = {
-  title: 'KNIFE Overview',
+  title: SITE_TITLE,
   url: SITE_URL,
   baseUrl: BASE_URL,
   deploymentBranch: 'gh-pages',
@@ -84,7 +85,7 @@ const config: Config = {
       },
     },
     navbar: {
-      title: 'KNIFE Overview',
+      title: SITE_TITLE,
       logo: {
         alt: 'KNIFE',
         src: 'img/logo.png',

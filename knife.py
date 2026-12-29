@@ -13,6 +13,10 @@ LOCALES = ("sk", "en")
 TYPES = {"knife": "knifes", "course": "courses", "sdlc": "sdlc", "7ds": "7ds", "q12": "q12"}  # typ -> priečinok v config/
 
 
+# ponúkame len typy, ktoré má repozitár nakonfigurované
+AVAILABLE = [t for t, f in TYPES.items() if (ROOT / "config" / f / f"{f}_config.yml").is_file()]
+
+
 def run(cmd, cwd=ROOT, env=None):
     code = subprocess.call([str(c) for c in cmd], cwd=cwd, env=env)
     if code:
@@ -290,7 +294,8 @@ def cmd_build(a):
     cmd_diary()
     sync()
     extra = (["--no-minify"] if a.fast else []) + a.extra
-    run([tool, "run", "build", "--", *extra], cwd=SITE, env=site_env("http://localhost:3000"))
+    public_url = setting("site_url", "http://localhost:3000")  # verejná adresa: site_url v config/global.yml
+    run([tool, "run", "build", "--", *extra], cwd=SITE, env=site_env(public_url))
 
 
 def cmd_serve(a):
@@ -303,8 +308,8 @@ def main():
     parser = argparse.ArgumentParser(prog="knife.py", description="KNIFE repozitár: nový záznam, náhľad, zostavenie.")
     sub = parser.add_subparsers(dest="command", required=True)
 
-    p = sub.add_parser("new", help="založí knife, course, sdlc, 7ds alebo q12")
-    p.add_argument("type", choices=TYPES)
+    p = sub.add_parser("new", help="založí " + ", ".join(AVAILABLE))
+    p.add_argument("type", choices=AVAILABLE)
     p.add_argument("name", help='názov, napr. "Môj prvý záznam"')
     p.add_argument("--title")
     p.add_argument("--id", help="predvolene ďalšie voľné číslo (K… alebo COUR_…)")

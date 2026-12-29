@@ -256,7 +256,7 @@ function _createMdxContent(props) {
           href: "../K000129-claude-skilly-osobny-alebo-projektovy/",
           children: "K000129 – Claude skilly: osobný alebo projektový, a kto vyhrá"
         }), " · ", (0,jsx_runtime.jsx)(_components.em, {
-          children: "inProgress"
+          children: "done"
         }), " · -"]
       }), "\n", (0,jsx_runtime.jsxs)(_components.li, {
         children: [(0,jsx_runtime.jsx)(_components.strong, {

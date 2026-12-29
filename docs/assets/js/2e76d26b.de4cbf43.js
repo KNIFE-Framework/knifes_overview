@@ -197,7 +197,7 @@ function _createMdxContent(props) {
           }), (0,jsx_runtime.jsx)(_components.td, {
             children: "2026-12-28 21:23"
           }), (0,jsx_runtime.jsx)(_components.td, {
-            children: "inProgress"
+            children: "done"
           }), (0,jsx_runtime.jsx)(_components.td, {})]
         }), (0,jsx_runtime.jsxs)(_components.tr, {
           children: [(0,jsx_runtime.jsx)(_components.td, {

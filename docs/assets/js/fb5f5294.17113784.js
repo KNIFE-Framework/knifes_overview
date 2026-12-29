@@ -147,6 +147,19 @@ function _createMdxContent(props) {
       }), (0,jsx_runtime.jsxs)(_components.tbody, {
         children: [(0,jsx_runtime.jsxs)(_components.tr, {
           children: [(0,jsx_runtime.jsx)(_components.td, {
+            children: "K000129"
+          }), (0,jsx_runtime.jsx)(_components.td, {
+            children: (0,jsx_runtime.jsx)(_components.a, {
+              href: "../K000129-Claude-Skills-Personal-or-Project/",
+              children: "K000129 – Claude skills: personal or project, and which one wins"
+            })
+          }), (0,jsx_runtime.jsx)(_components.td, {
+            children: "2026-12-28 22:04"
+          }), (0,jsx_runtime.jsx)(_components.td, {
+            children: "done"
+          }), (0,jsx_runtime.jsx)(_components.td, {})]
+        }), (0,jsx_runtime.jsxs)(_components.tr, {
+          children: [(0,jsx_runtime.jsx)(_components.td, {
             children: "K000127"
           }), (0,jsx_runtime.jsx)(_components.td, {
             children: (0,jsx_runtime.jsx)(_components.a, {

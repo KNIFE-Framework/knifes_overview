@@ -162,32 +162,6 @@ function _createMdxContent(props) {
           })]
         }), (0,jsx_runtime.jsxs)(_components.tr, {
           children: [(0,jsx_runtime.jsx)(_components.td, {
-            children: "K1000999"
-          }), (0,jsx_runtime.jsx)(_components.td, {
-            children: (0,jsx_runtime.jsx)(_components.a, {
-              href: "../K1000999/",
-              children: "K1000999 – KNIFE – Test script-created instance"
-            })
-          }), (0,jsx_runtime.jsx)(_components.td, {
-            children: "2025-11-23 16:35"
-          }), (0,jsx_runtime.jsx)(_components.td, {
-            children: "backlog"
-          }), (0,jsx_runtime.jsx)(_components.td, {})]
-        }), (0,jsx_runtime.jsxs)(_components.tr, {
-          children: [(0,jsx_runtime.jsx)(_components.td, {
-            children: "K000999"
-          }), (0,jsx_runtime.jsx)(_components.td, {
-            children: (0,jsx_runtime.jsx)(_components.a, {
-              href: "../K000999/",
-              children: "K000999 – KNIFE – Test script-created instance"
-            })
-          }), (0,jsx_runtime.jsx)(_components.td, {
-            children: "2025-11-22 22:22"
-          }), (0,jsx_runtime.jsx)(_components.td, {
-            children: "backlog"
-          }), (0,jsx_runtime.jsx)(_components.td, {})]
-        }), (0,jsx_runtime.jsxs)(_components.tr, {
-          children: [(0,jsx_runtime.jsx)(_components.td, {
             children: "K000131"
           }), (0,jsx_runtime.jsx)(_components.td, {
             children: (0,jsx_runtime.jsx)(_components.a, {

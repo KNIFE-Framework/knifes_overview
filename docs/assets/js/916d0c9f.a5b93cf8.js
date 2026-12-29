@@ -1063,20 +1063,6 @@ function _createMdxContent(props) {
         })]
       }), "\n", (0,jsx_runtime.jsxs)(_components.li, {
         children: [(0,jsx_runtime.jsx)(_components.strong, {
-          children: "K000999"
-        }), " — 2025-11-22 22:22 — ", (0,jsx_runtime.jsx)(_components.a, {
-          href: "../K000999/",
-          children: "K000999 – KNIFE – Test script-created instance"
-        })]
-      }), "\n", (0,jsx_runtime.jsxs)(_components.li, {
-        children: [(0,jsx_runtime.jsx)(_components.strong, {
-          children: "K1000999"
-        }), " — 2025-11-23 16:35 — ", (0,jsx_runtime.jsx)(_components.a, {
-          href: "../K1000999/",
-          children: "K1000999 – KNIFE – Test script-created instance"
-        })]
-      }), "\n", (0,jsx_runtime.jsxs)(_components.li, {
-        children: [(0,jsx_runtime.jsx)(_components.strong, {
           children: "REF-UAT-001"
         }), " — 2025-10-05 — ", (0,jsx_runtime.jsx)(_components.a, {
           href: "../K000026-knife-framework-pre-vyvoj-a-ucenie-sa-libreoffice-python/",

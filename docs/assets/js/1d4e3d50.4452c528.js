@@ -233,24 +233,6 @@ function _createMdxContent(props) {
         }), " · top"]
       }), "\n", (0,jsx_runtime.jsxs)(_components.li, {
         children: [(0,jsx_runtime.jsx)(_components.strong, {
-          children: "K1000999"
-        }), " · ", (0,jsx_runtime.jsx)(_components.a, {
-          href: "../K1000999/",
-          children: "K1000999 – KNIFE – Test script-created instance"
-        }), " · ", (0,jsx_runtime.jsx)(_components.em, {
-          children: "backlog"
-        }), " · -"]
-      }), "\n", (0,jsx_runtime.jsxs)(_components.li, {
-        children: [(0,jsx_runtime.jsx)(_components.strong, {
-          children: "K000999"
-        }), " · ", (0,jsx_runtime.jsx)(_components.a, {
-          href: "../K000999/",
-          children: "K000999 – KNIFE – Test script-created instance"
-        }), " · ", (0,jsx_runtime.jsx)(_components.em, {
-          children: "backlog"
-        }), " · -"]
-      }), "\n", (0,jsx_runtime.jsxs)(_components.li, {
-        children: [(0,jsx_runtime.jsx)(_components.strong, {
           children: "K000131"
         }), " · ", (0,jsx_runtime.jsx)(_components.a, {
           href: "../K000131-obs-virtualna-kamera-teams/",

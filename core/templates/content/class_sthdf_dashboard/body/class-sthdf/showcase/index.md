@@ -1,6 +1,6 @@
 ---
 id: showcase
-title: ✨ Showcase — Best of 2025
+title: ✨ Showcase — Best of @@YEAR_START@@
 description: Curated highlights from student work and projects.
 sidebar_label: Showcase
 sidebar_position: 3
@@ -17,7 +17,7 @@ knife:
 
 [🏠 Domov](../../index.md) · [⬅️ Nahor](../index.md)
 
-# Showcase — Best of 2025
+# Showcase — Best of @@YEAR_START@@
 
 Sem vyber prehľadne najlepšie práce (schválené do Public).
 

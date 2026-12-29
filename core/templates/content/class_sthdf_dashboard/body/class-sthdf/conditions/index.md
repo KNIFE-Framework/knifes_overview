@@ -1,7 +1,7 @@
 ---
 id: conditions
 title: 🧭 Assignments & Milestones
-description: Rules, grading, deadlines, and submission flow for STHDF 2025–2026.
+description: Rules, grading, deadlines, and submission flow for STHDF @@YEAR@@.
 sidebar_label: Assignments & Milestones
 sidebar_position: 2
 keywords: [assignments, milestones, grading]

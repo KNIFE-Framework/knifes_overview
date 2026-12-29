@@ -1,11 +1,11 @@
 ---
 id: home-sk
 title: 🏠 Domov (SK)
-description: Vstupná stránka pre slovenskú verziu kurzu STHDF 2025–2026
+description: Vstupná stránka pre slovenskú verziu kurzu STHDF @@YEAR@@
 sidebar_position: 0
 ---
 
-# Vitaj v STHDF 2025–2026 🎓
+# Vitaj v STHDF @@YEAR@@ 🎓
 
 Toto je hlavná stránka pre slovenskú časť kurzu **Systémové myslenie v IT a digitálnej fabrikácii**.  
 Áno, sme na GitHube — kde iní vidia len repozitáre, my budujeme celé 🏗️ **poznatkové mestá**.

@@ -1,7 +1,7 @@
 ---
 id: about
 title: 📘 About the Course
-description: Overview of the STHDF 2025–2026 course – goals, format, tooling, and outcomes.
+description: Overview of the STHDF @@YEAR@@ course – goals, format, tooling, and outcomes.
 sidebar_label: About the Course
 sidebar_position: 1
 keywords: [STHDF, course, overview]
@@ -19,7 +19,7 @@ knife:
 
 # About the Course
 
-Stručný popis predmetu STHDF 2025–2026. (Nahradíš vlastným obsahom.)
+Stručný popis predmetu STHDF @@YEAR@@. (Nahradíš vlastným obsahom.)
 
 ## Ciele
 - Rozvoj systémového myslenia v IT a digitálnej fabrikácii.

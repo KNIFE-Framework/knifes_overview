@@ -251,6 +251,15 @@ function _createMdxContent(props) {
         }), " · -"]
       }), "\n", (0,jsx_runtime.jsxs)(_components.li, {
         children: [(0,jsx_runtime.jsx)(_components.strong, {
+          children: "K000130"
+        }), " · ", (0,jsx_runtime.jsx)(_components.a, {
+          href: "../K000130-spolupraca-s-claude-okna-kontext-zdielanie/",
+          children: "K000130 – Spolupráca s Claude: okná, kontext a zdieľanie"
+        }), " · ", (0,jsx_runtime.jsx)(_components.em, {
+          children: "inProgress"
+        }), " · -"]
+      }), "\n", (0,jsx_runtime.jsxs)(_components.li, {
+        children: [(0,jsx_runtime.jsx)(_components.strong, {
           children: "K000129"
         }), " · ", (0,jsx_runtime.jsx)(_components.a, {
           href: "../K000129-claude-skilly-osobny-alebo-projektovy/",

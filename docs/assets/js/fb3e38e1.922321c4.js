@@ -1,5 +1,5 @@
 "use strict";
-(globalThis["webpackChunkknife_preview"] = globalThis["webpackChunkknife_preview"] || []).push([[35490],{
+(globalThis["webpackChunkknife_preview"] = globalThis["webpackChunkknife_preview"] || []).push([[72164],{
 
 /***/ 28453:
 /***/ ((__unused_webpack___webpack_module__, __webpack_exports__, __webpack_require__) => {
@@ -96,7 +96,7 @@ function MDXProvider(properties) {
 
 /***/ }),
 
-/***/ 74157:
+/***/ 32247:
 /***/ ((__unused_webpack_module, __webpack_exports__, __webpack_require__) => {
 
 // ESM COMPAT FLAG
@@ -108,28 +108,28 @@ __webpack_require__.d(__webpack_exports__, {
   contentTitle: () => (/* binding */ contentTitle),
   "default": () => (/* binding */ MDXContent),
   frontMatter: () => (/* binding */ frontMatter),
-  metadata: () => (/* reexport */ site_docs_en_knifes_k_000129_claude_skills_personal_or_project_index_md_408_namespaceObject),
+  metadata: () => (/* reexport */ site_docs_sk_knifes_k_000129_claude_skilly_osobny_alebo_projektovy_index_md_fb3_namespaceObject),
   toc: () => (/* binding */ toc)
 });
 
-;// ./.docusaurus/docusaurus-plugin-content-docs/default/site-docs-en-knifes-k-000129-claude-skills-personal-or-project-index-md-408.json
-const site_docs_en_knifes_k_000129_claude_skills_personal_or_project_index_md_408_namespaceObject = /*#__PURE__*/JSON.parse('{"id":"en/knifes/K000129-Claude-Skills-Personal-or-Project/K000129","title":"K000129 – Claude skills: personal or project, and which one wins","description":"When a Claude skill belongs in your home folder and when in the repository, which one wins when names collide, and how to keep a repository self-contained.","source":"@site/docs/en/knifes/K000129-Claude-Skills-Personal-or-Project/index.md","sourceDirName":"en/knifes/K000129-Claude-Skills-Personal-or-Project","slug":"/en/knifes/K000129-Claude-Skills-Personal-or-Project/","permalink":"/en/knifes/K000129-Claude-Skills-Personal-or-Project/","draft":false,"unlisted":false,"tags":[{"inline":true,"label":"claude-code","permalink":"/doc-tags/claude-code"},{"inline":true,"label":"skills","permalink":"/doc-tags/skills"},{"inline":true,"label":"configuration","permalink":"/doc-tags/configuration"},{"inline":true,"label":"guide","permalink":"/doc-tags/guide"}],"version":"current","frontMatter":{"fm_version":"1.0.1","fm_build":"2026-12-28T21:04:28.233225+00:00","fm_version_comment":"","id":"K000129","guid":"da3bfddf-e72e-479f-a6f5-9a7180bdd6a1","dao":"knife","title":"K000129 – Claude skills: personal or project, and which one wins","description":"When a Claude skill belongs in your home folder and when in the repository, which one wins when names collide, and how to keep a repository self-contained.","author":"Roman Kazicka","authors":["Roman Kazicka"],"category":"KNIFE","type":"guide","priority":"","tags":["claude-code","skills","configuration","guide"],"locale":"en","created":"2026-12-28 22:04","modified":"2026-12-28 22:04","status":"done","privacy":"public","rights_holder_content":"Roman Kazicka","rights_holder_system":"CAA / KNIFE / LetItGrow","license":"CC-BY-NC-SA-4.0","disclaimer":"Use at your own risk. Methods provided as-is; participation is voluntary and context-aware.","copyright":"© 2026 Roman Kazicka","origin_repo":"","origin_repo_url":"","origin_commit":"","origin_branch":"","origin_system":"CAA","origin_author":"Roman Kazicka","origin_imported_from":"","origin_import_date":"","fm_reserved1":"","fm_reserved2":""},"sidebar":"tutorialSidebar","previous":{"title":"K000127 – AI video: tool comparison","permalink":"/en/knifes/K000127-AI-Video-Tool-Comparison/"},"next":{"title":"KNIFE – Knowledge In Friendly Examples","permalink":"/en/knifes/"}}');
+;// ./.docusaurus/docusaurus-plugin-content-docs/default/site-docs-sk-knifes-k-000129-claude-skilly-osobny-alebo-projektovy-index-md-fb3.json
+const site_docs_sk_knifes_k_000129_claude_skilly_osobny_alebo_projektovy_index_md_fb3_namespaceObject = /*#__PURE__*/JSON.parse('{"id":"sk/knifes/K000129-claude-skilly-osobny-alebo-projektovy/K000129","title":"K000129 – Claude skilly: osobný alebo projektový, a kto vyhrá","description":"Kedy patrí Claude skill do domovského priečinka a kedy do repozitára, ktorý vyhrá pri rovnakom mene a ako udržať repozitár izolovaný.","source":"@site/docs/sk/knifes/K000129-claude-skilly-osobny-alebo-projektovy/index.md","sourceDirName":"sk/knifes/K000129-claude-skilly-osobny-alebo-projektovy","slug":"/sk/knifes/K000129-claude-skilly-osobny-alebo-projektovy/","permalink":"/sk/knifes/K000129-claude-skilly-osobny-alebo-projektovy/","draft":false,"unlisted":false,"tags":[{"inline":true,"label":"claude-code","permalink":"/doc-tags/claude-code"},{"inline":true,"label":"skills","permalink":"/doc-tags/skills"},{"inline":true,"label":"konfiguracia","permalink":"/doc-tags/konfiguracia"},{"inline":true,"label":"guide","permalink":"/doc-tags/guide"}],"version":"current","frontMatter":{"fm_version":"1.0.1","fm_build":"2026-12-28T20:23:53.959507+00:00","fm_version_comment":"","id":"K000129","guid":"5ec8704f-16bc-4751-9714-5279eec2c5fe","dao":"knife","title":"K000129 – Claude skilly: osobný alebo projektový, a kto vyhrá","description":"Kedy patrí Claude skill do domovského priečinka a kedy do repozitára, ktorý vyhrá pri rovnakom mene a ako udržať repozitár izolovaný.","author":"Roman Kazicka","authors":["Roman Kazicka"],"category":"KNIFE","type":"guide","priority":"","tags":["claude-code","skills","konfiguracia","guide"],"locale":"sk","created":"2026-12-28 21:23","modified":"2026-12-28 21:23","status":"done","privacy":"public","rights_holder_content":"Roman Kazicka","rights_holder_system":"CAA / KNIFE / LetItGrow","license":"CC-BY-NC-SA-4.0","disclaimer":"Use at your own risk. Methods provided as-is; participation is voluntary and context-aware.","copyright":"© 2026 Roman Kazicka","origin_repo":"","origin_repo_url":"","origin_commit":"","origin_branch":"","origin_system":"CAA","origin_author":"Roman Kazicka","origin_imported_from":"","origin_import_date":"","fm_reserved1":"","fm_reserved2":""},"sidebar":"tutorialSidebar","previous":{"title":"K000128 – Hybridná AI: lokálne a externé LLM (Ollama, LM Studio, OpenCode)","permalink":"/sk/knifes/K000128-hybridna-ai-lokalne-a-externe-llm/"},"next":{"title":"K000130 – Spolupráca s Claude: okná, kontext a zdieľanie","permalink":"/sk/knifes/K000130-spolupraca-s-claude-okna-kontext-zdielanie/"}}');
 // EXTERNAL MODULE: ./node_modules/react/jsx-runtime.js
 var jsx_runtime = __webpack_require__(74848);
 // EXTERNAL MODULE: ./node_modules/@mdx-js/react/lib/index.js
 var lib = __webpack_require__(28453);
-;// ./docs/en/knifes/K000129-Claude-Skills-Personal-or-Project/index.md
+;// ./docs/sk/knifes/K000129-claude-skilly-osobny-alebo-projektovy/index.md
 
 
 const frontMatter = {
 	fm_version: '1.0.1',
-	fm_build: '2026-12-28T21:04:28.233225+00:00',
+	fm_build: '2026-12-28T20:23:53.959507+00:00',
 	fm_version_comment: '',
 	id: 'K000129',
-	guid: 'da3bfddf-e72e-479f-a6f5-9a7180bdd6a1',
+	guid: '5ec8704f-16bc-4751-9714-5279eec2c5fe',
 	dao: 'knife',
-	title: 'K000129 – Claude skills: personal or project, and which one wins',
-	description: 'When a Claude skill belongs in your home folder and when in the repository, which one wins when names collide, and how to keep a repository self-contained.',
+	title: 'K000129 – Claude skilly: osobný alebo projektový, a kto vyhrá',
+	description: 'Kedy patrí Claude skill do domovského priečinka a kedy do repozitára, ktorý vyhrá pri rovnakom mene a ako udržať repozitár izolovaný.',
 	author: 'Roman Kazicka',
 	authors: [
 		'Roman Kazicka'
@@ -140,12 +140,12 @@ const frontMatter = {
 	tags: [
 		'claude-code',
 		'skills',
-		'configuration',
+		'konfiguracia',
 		'guide'
 	],
-	locale: 'en',
-	created: '2026-12-28 22:04',
-	modified: '2026-12-28 22:04',
+	locale: 'sk',
+	created: '2026-12-28 21:23',
+	modified: '2026-12-28 21:23',
 	status: 'done',
 	privacy: 'public',
 	rights_holder_content: 'Roman Kazicka',
@@ -164,7 +164,7 @@ const frontMatter = {
 	fm_reserved1: '',
 	fm_reserved2: ''
 };
-const contentTitle = 'Claude skills: personal or project, and which one wins';
+const contentTitle = 'Claude skilly: osobný alebo projektový, a kto vyhrá';
 
 const assets = {
 
@@ -173,28 +173,28 @@ const assets = {
 
 
 const toc = [{
-  "value": "🎯 What it solves",
-  "id": "-what-it-solves",
+  "value": "🎯 Čo rieši (účel, cieľ)",
+  "id": "-čo-rieši-účel-cieľ",
   "level": 2
 }, {
-  "value": "🧩 How it solves it",
-  "id": "-how-it-solves-it",
+  "value": "🧩 Ako to rieši (princíp)",
+  "id": "-ako-to-rieši-princíp",
   "level": 2
 }, {
-  "value": "🧪 How to use it",
-  "id": "-how-to-use-it",
+  "value": "🧪 Ako to použiť (aplikácia)",
+  "id": "-ako-to-použiť-aplikácia",
   "level": 2
 }, {
-  "value": "💡 Tips and notes",
-  "id": "-tips-and-notes",
+  "value": "💡 Tipy a poznámky",
+  "id": "-tipy-a-poznámky",
   "level": 2
 }, {
-  "value": "✅ Summary",
-  "id": "-summary",
+  "value": "✅ Hodnota / Zhrnutie",
+  "id": "-hodnota--zhrnutie",
   "level": 2
 }, {
-  "value": "Sources",
-  "id": "sources",
+  "value": "Zdroje",
+  "id": "zdroje",
   "level": 2
 }];
 function _createMdxContent(props) {
@@ -205,6 +205,7 @@ function _createMdxContent(props) {
     h1: "h1",
     h2: "h2",
     header: "header",
+    hr: "hr",
     li: "li",
     ol: "ol",
     p: "p",
@@ -223,195 +224,195 @@ function _createMdxContent(props) {
   return (0,jsx_runtime.jsxs)(jsx_runtime.Fragment, {
     children: [(0,jsx_runtime.jsx)(_components.header, {
       children: (0,jsx_runtime.jsx)(_components.h1, {
-        id: "claude-skills-personal-or-project-and-which-one-wins",
-        children: "Claude skills: personal or project, and which one wins"
+        id: "claude-skilly-osobný-alebo-projektový-a-kto-vyhrá",
+        children: "Claude skilly: osobný alebo projektový, a kto vyhrá"
       })
     }), "\n", (0,jsx_runtime.jsxs)(_components.blockquote, {
       children: ["\n", (0,jsx_runtime.jsxs)(_components.p, {
         children: [(0,jsx_runtime.jsx)(_components.strong, {
           children: "KNIFE"
         }), " – Knowledge In Friendly Examples\n", (0,jsx_runtime.jsx)(_components.strong, {
-          children: "Level:"
+          children: "Úroveň:"
         }), " Beginner\n", (0,jsx_runtime.jsx)(_components.strong, {
-          children: "Tags:"
+          children: "Tagy:"
         }), " ", (0,jsx_runtime.jsx)(_components.code, {
           children: "claude-code"
         }), " ", (0,jsx_runtime.jsx)(_components.code, {
           children: "skills"
         }), " ", (0,jsx_runtime.jsx)(_components.code, {
-          children: "configuration"
+          children: "konfiguracia"
         }), " ", (0,jsx_runtime.jsx)(_components.code, {
           children: "guide"
         })]
       }), "\n"]
     }), "\n", (0,jsx_runtime.jsx)(_components.h2, {
-      id: "-what-it-solves",
-      children: "🎯 What it solves"
+      id: "-čo-rieši-účel-cieľ",
+      children: "🎯 Čo rieši (účel, cieľ)"
     }), "\n", (0,jsx_runtime.jsxs)(_components.p, {
-      children: ["You type ", (0,jsx_runtime.jsx)(_components.code, {
+      children: ["Napíšeš ", (0,jsx_runtime.jsx)(_components.code, {
         children: "/knife"
-      }), " expecting the command of the current project, but something else runs and it points at another repository. The cause is a skill with the same name in your home folder."]
+      }), " a očakávaš príkaz tohto projektu, no spustí sa niečo iné, čo mieri do cudzieho repozitára. Príčina je, že skill s rovnakým menom existuje aj v tvojom domovskom priečinku."]
     }), "\n", (0,jsx_runtime.jsxs)(_components.p, {
-      children: ["The goal is to know ", (0,jsx_runtime.jsx)(_components.strong, {
-        children: "where a skill lives, where it applies and what travels with a clone"
+      children: ["Cieľom je vedieť, ", (0,jsx_runtime.jsx)(_components.strong, {
+        children: "kde skill leží, kde platí a čo pôjde s klonom repozitára"
       }), "."]
     }), "\n", (0,jsx_runtime.jsx)(_components.h2, {
-      id: "-how-it-solves-it",
-      children: "🧩 How it solves it"
+      id: "-ako-to-rieši-princíp",
+      children: "🧩 Ako to rieši (princíp)"
     }), "\n", (0,jsx_runtime.jsxs)(_components.table, {
       children: [(0,jsx_runtime.jsx)(_components.thead, {
         children: (0,jsx_runtime.jsxs)(_components.tr, {
           children: [(0,jsx_runtime.jsx)(_components.th, {}), (0,jsx_runtime.jsx)(_components.th, {
-            children: "Personal"
+            children: "Osobný"
           }), (0,jsx_runtime.jsx)(_components.th, {
-            children: "Project"
+            children: "Projektový"
           })]
         })
       }), (0,jsx_runtime.jsxs)(_components.tbody, {
         children: [(0,jsx_runtime.jsxs)(_components.tr, {
           children: [(0,jsx_runtime.jsx)(_components.td, {
-            children: "Location"
+            children: "Kde leží"
           }), (0,jsx_runtime.jsx)(_components.td, {
             children: (0,jsx_runtime.jsx)(_components.code, {
-              children: "~/.claude/skills/<name>/SKILL.md"
+              children: "~/.claude/skills/<meno>/SKILL.md"
             })
           }), (0,jsx_runtime.jsxs)(_components.td, {
             children: [(0,jsx_runtime.jsx)(_components.code, {
-              children: ".claude/skills/<name>/SKILL.md"
-            }), " or ", (0,jsx_runtime.jsx)(_components.code, {
-              children: ".claude/commands/<name>.md"
-            }), " in the repository"]
+              children: ".claude/skills/<meno>/SKILL.md"
+            }), " alebo ", (0,jsx_runtime.jsx)(_components.code, {
+              children: ".claude/commands/<meno>.md"
+            }), " v repozitári"]
           })]
         }), (0,jsx_runtime.jsxs)(_components.tr, {
           children: [(0,jsx_runtime.jsx)(_components.td, {
-            children: "Applies"
+            children: "Kde platí"
           }), (0,jsx_runtime.jsx)(_components.td, {
-            children: "in all your projects on this computer"
+            children: "vo všetkých tvojich projektoch na tomto počítači"
           }), (0,jsx_runtime.jsx)(_components.td, {
-            children: "in that project"
+            children: "v tom projekte"
           })]
         }), (0,jsx_runtime.jsxs)(_components.tr, {
           children: [(0,jsx_runtime.jsx)(_components.td, {
-            children: "Travels with a clone"
+            children: "Ide s klonom"
           }), (0,jsx_runtime.jsx)(_components.td, {
-            children: "no"
+            children: "nie"
           }), (0,jsx_runtime.jsx)(_components.td, {
-            children: "yes, if committed"
+            children: "áno, ak je commitnutý"
           })]
         }), (0,jsx_runtime.jsxs)(_components.tr, {
           children: [(0,jsx_runtime.jsx)(_components.td, {
-            children: "Same name"
+            children: "Pri rovnakom mene"
           }), (0,jsx_runtime.jsx)(_components.td, {
             children: (0,jsx_runtime.jsx)(_components.strong, {
-              children: "takes precedence"
+              children: "má prednosť"
             })
           }), (0,jsx_runtime.jsx)(_components.td, {
-            children: "yields to the personal one"
+            children: "ustúpi osobnému"
           })]
         })]
       })]
     }), "\n", (0,jsx_runtime.jsx)(_components.p, {
-      children: "The Claude Code documentation says:"
+      children: "Dokumentácia Claude Code k tomu píše:"
     }), "\n", (0,jsx_runtime.jsxs)(_components.ul, {
       children: ["\n", (0,jsx_runtime.jsx)(_components.li, {
-        children: "\"Enterprise over personal, and personal over project.\""
+        children: "„Enterprise over personal, and personal over project.“"
       }), "\n", (0,jsx_runtime.jsxs)(_components.li, {
-        children: ["When a skill and a file in ", (0,jsx_runtime.jsx)(_components.code, {
+        children: ["Pri zhode skillu a súboru v ", (0,jsx_runtime.jsx)(_components.code, {
           children: ".claude/commands/"
-        }), " share a name, the skill wins."]
+        }), " vyhráva skill."]
       }), "\n"]
     }), "\n", (0,jsx_runtime.jsxs)(_components.p, {
-      children: ["Watch out for the opposite expectation: the closer setting (project) does ", (0,jsx_runtime.jsx)(_components.strong, {
-        children: "not"
-      }), " override the more distant one (personal) here."]
+      children: ["Pozor na opačné očakávanie: bližšie nastavenie (projektové) tu ", (0,jsx_runtime.jsx)(_components.strong, {
+        children: "neprebíja"
+      }), " vzdialenejšie (osobné)."]
     }), "\n", (0,jsx_runtime.jsx)(_components.h2, {
-      id: "-how-to-use-it",
-      children: "🧪 How to use it"
+      id: "-ako-to-použiť-aplikácia",
+      children: "🧪 Ako to použiť (aplikácia)"
     }), "\n", (0,jsx_runtime.jsxs)(_components.p, {
       children: [(0,jsx_runtime.jsx)(_components.strong, {
-        children: "Rule of thumb:"
-      }), " if a skill mentions a specific path, repository or project rules, it belongs in the repository. Keep personal skills for what you want to behave the same everywhere."]
+        children: "Pomôcka pri rozhodovaní:"
+      }), " ak skill spomína konkrétnu cestu, repozitár alebo pravidlá projektu, patrí do repozitára. Osobný nechaj na to, čo chceš mať všade rovnako."]
     }), "\n", (0,jsx_runtime.jsxs)(_components.p, {
       children: [(0,jsx_runtime.jsx)(_components.strong, {
-        children: "A real example."
-      }), " One personal ", (0,jsx_runtime.jsx)(_components.code, {
+        children: "Príklad z praxe."
+      }), " Jeden osobný skill ", (0,jsx_runtime.jsx)(_components.code, {
         children: "knife"
-      }), " skill served two repositories and contained a \"topic → repository\" table. A new template repository had its own ", (0,jsx_runtime.jsx)(_components.code, {
+      }), " obsluhoval dva repozitáre a obsahoval tabuľku „téma → repozitár“. Nový šablónový repozitár mal vlastný príkaz ", (0,jsx_runtime.jsx)(_components.code, {
         children: "/knife"
-      }), " command, which the personal skill would have shadowed."]
+      }), ", ktorý by osobný skill prekryl."]
     }), "\n", (0,jsx_runtime.jsx)(_components.p, {
-      children: "The fix:"
+      children: "Riešenie:"
     }), "\n", (0,jsx_runtime.jsxs)(_components.ol, {
       children: ["\n", (0,jsx_runtime.jsx)(_components.li, {
-        children: "Back up the personal skill."
+        children: "Osobný skill zálohovať."
       }), "\n", (0,jsx_runtime.jsx)(_components.li, {
-        children: "Give each repository its own copy, edited so that it only talks about that repository."
+        children: "Do každého repozitára dať vlastnú kópiu, upravenú tak, aby hovorila len o ňom."
       }), "\n", (0,jsx_runtime.jsx)(_components.li, {
-        children: "Add a rule to the copy: work only in this repository, go outside only on explicit request."
+        children: "Do kópie doplniť pravidlo: pracuj len v tomto repozitári, mimo neho len na výslovný pokyn."
       }), "\n", (0,jsx_runtime.jsx)(_components.li, {
-        children: "Remove the personal skill."
+        children: "Osobný skill odstrániť."
       }), "\n"]
     }), "\n", (0,jsx_runtime.jsx)(_components.p, {
-      children: "Check what you have, personal and per project:"
+      children: "Kontrola, čo máš osobné a čo projektové:"
     }), "\n", (0,jsx_runtime.jsx)(_components.pre, {
       children: (0,jsx_runtime.jsx)(_components.code, {
         className: "language-bash",
         children: "ls ~/.claude/skills\nls .claude/skills .claude/commands\n"
       })
     }), "\n", (0,jsx_runtime.jsx)(_components.h2, {
-      id: "-tips-and-notes",
-      children: "💡 Tips and notes"
+      id: "-tipy-a-poznámky",
+      children: "💡 Tipy a poznámky"
     }), "\n", (0,jsx_runtime.jsxs)(_components.ul, {
       children: ["\n", (0,jsx_runtime.jsx)(_components.li, {
-        children: "Do not put absolute paths into a repository skill. They will not work after cloning on another computer."
+        children: "Do skillu v repozitári nepíš absolútne cesty. Po klonovaní na inom počítači by neplatili."
       }), "\n", (0,jsx_runtime.jsx)(_components.li, {
-        children: "A skill in a public repository is public. Before committing, check that it does not mention private projects."
+        children: "Skill vo verejnom repozitári je verejný. Pred commitom skontroluj, či nespomína súkromné projekty."
       }), "\n", (0,jsx_runtime.jsx)(_components.li, {
-        children: "Until a new copy is committed, a clone will not contain it."
+        children: "Kým nová kópia nie je commitnutá, v klone nebude."
       }), "\n", (0,jsx_runtime.jsxs)(_components.li, {
-        children: [(0,jsx_runtime.jsx)(_components.code, {
+        children: ["Podobne sa delí aj ", (0,jsx_runtime.jsx)(_components.code, {
           children: "CLAUDE.md"
-        }), " splits the same way: ", (0,jsx_runtime.jsx)(_components.code, {
+        }), ": ", (0,jsx_runtime.jsx)(_components.code, {
           children: "~/.claude/CLAUDE.md"
-        }), " is personal, ", (0,jsx_runtime.jsx)(_components.code, {
+        }), " je osobný, ", (0,jsx_runtime.jsx)(_components.code, {
           children: "CLAUDE.md"
-        }), " in the repository belongs to the project."]
+        }), " v repozitári patrí projektu."]
       }), "\n"]
     }), "\n", (0,jsx_runtime.jsx)(_components.h2, {
-      id: "-summary",
-      children: "✅ Summary"
+      id: "-hodnota--zhrnutie",
+      children: "✅ Hodnota / Zhrnutie"
     }), "\n", (0,jsx_runtime.jsx)(_components.p, {
-      children: "A personal skill applies everywhere and takes precedence. A project skill travels with the repository. A repository that should work for someone else must contain everything it needs."
+      children: "Osobný skill platí všade a má prednosť. Projektový ide s repozitárom. Repozitár, ktorý má fungovať aj u niekoho iného, musí mať všetko potrebné v sebe."
     }), "\n", (0,jsx_runtime.jsxs)(_components.p, {
       children: [(0,jsx_runtime.jsx)(_components.strong, {
-        children: "What is verified (28 Dec 2026):"
-      }), " the order of precedence is taken from the documentation; I did not run the shadowing case in practice. Splitting the skill into two copies and removing the personal one has been done. After the split, the template repository offered its own ", (0,jsx_runtime.jsx)(_components.code, {
+        children: "Čo je overené (28. 12. 2026):"
+      }), " poradie prednosti je prevzaté z dokumentácie, prekrytie príkazu som v praxi nespúšťal. Rozdelenie skillu na dve kópie a odstránenie osobného je urobené. Po rozdelení sa v šablónovom repozitári ponúkal jeho vlastný príkaz ", (0,jsx_runtime.jsx)(_components.code, {
         children: "/knife"
-      }), " command. The copies in the target repositories have not been run yet."]
+      }), ". Kópie v cieľových repozitároch zatiaľ neboli spustené."]
     }), "\n", (0,jsx_runtime.jsx)(_components.h2, {
-      id: "sources",
-      children: "Sources"
+      id: "zdroje",
+      children: "Zdroje"
     }), "\n", (0,jsx_runtime.jsxs)(_components.ul, {
       children: ["\n", (0,jsx_runtime.jsxs)(_components.li, {
         children: [(0,jsx_runtime.jsx)(_components.a, {
           href: "https://code.claude.com/docs/en/skills",
           children: "Claude Code: Skills"
-        }), ", as of 28 Dec 2026"]
+        }), ", stav k 28. 12. 2026"]
       }), "\n"]
     }), "\n", (0,jsx_runtime.jsxs)(_components.blockquote, {
       children: ["\n", (0,jsx_runtime.jsxs)(_components.p, {
         children: [(0,jsx_runtime.jsx)(_components.a, {
-          href: "/en/knifes/knifes_overview/KNIFE_OVERVIEW_BLOG_EN",
-          children: "⬅ KNIFES – Overview"
+          href: "/sk/knifes/knifes_overview/KNIFE_OVERVIEW_BLOG",
+          children: "⬅ KNIFES – Prehľad"
         }), " • ", (0,jsx_runtime.jsx)(_components.a, {
-          href: "/en/knifes/knifes_overview/KNIFE_OVERVIEW_LIST_EN",
-          children: "List"
+          href: "/sk/knifes/knifes_overview/KNIFE_OVERVIEW_LIST",
+          children: "Zoznam"
         }), " • ", (0,jsx_runtime.jsx)(_components.a, {
-          href: "/en/knifes/knifes_overview/KNIFE_OVERVIEW_DETAILS_EN",
-          children: "Details"
+          href: "/sk/knifes/knifes_overview/KNIFE_OVERVIEW_DETAILS",
+          children: "Detaily"
         })]
       }), "\n"]
-    })]
+    }), "\n", (0,jsx_runtime.jsx)(_components.hr, {})]
   });
 }
 function MDXContent(props = {}) {

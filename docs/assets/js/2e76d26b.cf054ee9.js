@@ -188,6 +188,19 @@ function _createMdxContent(props) {
           }), (0,jsx_runtime.jsx)(_components.td, {})]
         }), (0,jsx_runtime.jsxs)(_components.tr, {
           children: [(0,jsx_runtime.jsx)(_components.td, {
+            children: "K000130"
+          }), (0,jsx_runtime.jsx)(_components.td, {
+            children: (0,jsx_runtime.jsx)(_components.a, {
+              href: "../K000130-spolupraca-s-claude-okna-kontext-zdielanie/",
+              children: "K000130 – Spolupráca s Claude: okná, kontext a zdieľanie"
+            })
+          }), (0,jsx_runtime.jsx)(_components.td, {
+            children: "2026-12-29"
+          }), (0,jsx_runtime.jsx)(_components.td, {
+            children: "inProgress"
+          }), (0,jsx_runtime.jsx)(_components.td, {})]
+        }), (0,jsx_runtime.jsxs)(_components.tr, {
+          children: [(0,jsx_runtime.jsx)(_components.td, {
             children: "K000129"
           }), (0,jsx_runtime.jsx)(_components.td, {
             children: (0,jsx_runtime.jsx)(_components.a, {

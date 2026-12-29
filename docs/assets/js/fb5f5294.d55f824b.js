@@ -147,6 +147,19 @@ function _createMdxContent(props) {
       }), (0,jsx_runtime.jsxs)(_components.tbody, {
         children: [(0,jsx_runtime.jsxs)(_components.tr, {
           children: [(0,jsx_runtime.jsx)(_components.td, {
+            children: "K000130"
+          }), (0,jsx_runtime.jsx)(_components.td, {
+            children: (0,jsx_runtime.jsx)(_components.a, {
+              href: "../K000130-working-with-claude-windows-context-sharing/",
+              children: "K000130 – Working with Claude: windows, context and sharing"
+            })
+          }), (0,jsx_runtime.jsx)(_components.td, {
+            children: "2026-12-29"
+          }), (0,jsx_runtime.jsx)(_components.td, {
+            children: "inProgress"
+          }), (0,jsx_runtime.jsx)(_components.td, {})]
+        }), (0,jsx_runtime.jsxs)(_components.tr, {
+          children: [(0,jsx_runtime.jsx)(_components.td, {
             children: "K000129"
           }), (0,jsx_runtime.jsx)(_components.td, {
             children: (0,jsx_runtime.jsx)(_components.a, {

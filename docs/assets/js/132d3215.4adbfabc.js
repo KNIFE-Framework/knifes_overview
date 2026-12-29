@@ -347,6 +347,13 @@ function _createMdxContent(props) {
           href: "../K000129-Claude-Skills-Personal-or-Project/",
           children: "K000129 – Claude skills: personal or project, and which one wins"
         })]
+      }), "\n", (0,jsx_runtime.jsxs)(_components.li, {
+        children: [(0,jsx_runtime.jsx)(_components.strong, {
+          children: "K000130"
+        }), " — 2026-12-29 — ", (0,jsx_runtime.jsx)(_components.a, {
+          href: "../K000130-working-with-claude-windows-context-sharing/",
+          children: "K000130 – Working with Claude: windows, context and sharing"
+        })]
       }), "\n"]
     })]
   });
